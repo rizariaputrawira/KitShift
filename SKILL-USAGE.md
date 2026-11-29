@@ -175,6 +175,7 @@ flowchart TD
     U16 --> U18
     U17 -. "Rendered checks authorized and available" .-> U18
     U0 -. "Optional React Native or Expo client" .-> U19["ui-expo-motion"]
+    U0 -. "Native desktop verification" .-> U21["ui-desktop"]
     U0 -. "Optional Swift client" .-> U20["code-swift-development"]
 ```
 
@@ -196,6 +197,7 @@ The image-to-code edge requires a separate implementation request; producing an 
 | [ui-sonner](skills/ui-sonner/SKILL.md) | M | “Our existing Sonner success toast appears twice; diagnose it without edits.” | Version- and lifecycle-aware findings, not installation of Sonner or a generic toast wrapper. |
 | [ui-stress-test](skills/ui-stress-test/SKILL.md) | M | “Propose booking-list edge cases: long tool names, empty results, missing optional descriptions, and large lists.” | Contract-aware cases with unknown limits named. Inspection-only requests create no fixtures or harnesses. |
 | [ui-browser](skills/ui-browser/SKILL.md) | M | “Inspect the booking page in an isolated browser at narrow and wide widths; report layout and console evidence.” | Observations from an actual permitted session, or an availability limit—not claims based only on source inspection. |
+| [ui-desktop](skills/ui-desktop/SKILL.md) | M | “Verify the native reservation dialog using the project's isolated desktop runner.” | Actual native interaction and asserted output, or a precise missing-driver limit; browser previews do not prove OS behavior. |
 | [ui-expo-motion](skills/ui-expo-motion/SKILL.md) | M | “Review drag/dismiss behavior in the optional Expo booking sheet, including interruption and reduced motion.” | React Native/Expo-specific proposals grounded in its actual SDK and dependencies; not web animation. |
 | [code-swift-development](skills/code-swift-development/SKILL.md) | M | “Review the optional Swift client's reservation-cache race against its actual concurrency settings.” | Swift/toolchain-specific diagnosis and a safe correction proposal; not a reason to add a native client. |
 

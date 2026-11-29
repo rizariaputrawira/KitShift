@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Added independently authored `ui-desktop` guidance for project-owned, isolated native UI verification and routed authorized operator-labeled UI journeys through browser or desktop procedures without bypassing consent. Added the skill to the usage catalogue and provenance inventory.
+  - Verification: disposable omp and agy bundles contained byte-identical guidance and desktop skill files; package names and both relative links resolved. In this source-loaded session, an isolated local browser showed `Reserved: orchid`, then `Reserved: iris`, while publication remained `Not published`; the approval button was not clicked. A disposable Xvfb/Zenity project runner captured `orchid` from the native dialog and asserted exit 0. Its first attempt failed with X11 `BadMatch` before the fixture was corrected to wait for the window to become viewable. A separate empty project had no desktop runner, so its native result remained unverified while the independent browser check ran.
+  - Limits: bundle integration and this fixture exercise do not establish native registration, live-provider behavior, generalized model compliance, comparative improvement, or support for other operating systems.
+
 - Made Playwright and local design independent opt-ins for both installers and saved profiles; retained hash-verified managed integrations and agy Filesystem roots when omitted. Core installs retain host-specific base MCP definitions. Consolidated onboarding and operator guidance.
   - Verification: 77 installer fixture tests passed, including native agy validation of core and full bundles; six updater tests passed, including isolated two-target updates and conflict refusal. Disposable default-home previews and installs verified both core server sets; 177 local README links resolved and the catalogue matched all 59 skill packages. MCP connectivity, authenticated services and model behavior were not exercised.
 

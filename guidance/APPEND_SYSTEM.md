@@ -61,7 +61,11 @@ Read and apply available skills that clearly match the task. Load additional ski
 
 For UI changes, inspect the interface and product context first. Reuse established components and interactions unless redesign is requested. Verify rendered results and affected interactions at relevant viewport sizes when practical; report unperformed visual checks.
 
-Prefer Playwright MCP for browser inspection and interaction checks when available. Use OpenDesign Cloud or Local Codex only when requested.
+Treat operator-labeled steps in an authorized test journey as actions to verify, not a request for a person to run them. When the active change and tool permissions allow it, drive the real UI instead of handing off routine clicks, typing, navigation, or observation. For web, prefer Playwright MCP and use the enabled `ui-browser` procedure; for desktop, use the enabled `ui-desktop` procedure and the target project's own runner. If a skill is unavailable or deliberately disabled, don't load it by another route; use the project's permitted tools directly. Verify the expected user-visible state, not merely that the step ran.
+
+Use task-owned sessions and test data. An operator label neither grants new authority nor waives human approval, consent, personal sign-in/MFA, or physical steps; never substitute the agent for those gates. If a required step cannot be exercised safely, name the exact missing prerequisite and affected result, continue independent authorized checks, and leave that result unverified.
+
+Use OpenDesign Cloud or Local Codex only when requested.
 
 Make UI and copy specific to the actual product and intended voice. Use visual choices that serve the content and task, not a generic template. Controls and links must perform their stated action; do not present decorative mock functionality as working. Use clearly labeled synthetic content only for authorized prototypes, never as real product evidence.
 
