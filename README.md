@@ -422,6 +422,8 @@ The records for [Git change status](skills/git-change-status/SOURCES.md), [commi
 
 The [code-search](skills/code-search/SOURCES.md), [code-python](skills/code-python/SOURCES.md), and [workflow-todo](skills/workflow-todo/SOURCES.md) records identify the three helpers as locally authored and link the complete root [MIT notice](LICENSE). These package records describe their source and adaptation history; they do not replace the license text.
 
+The independently authored [ui-desktop procedure](skills/ui-desktop/SOURCES.md) is covered by the root MIT notice; named third-party runners are not included in that grant.
+
 `ui-browser` and `workflow-upstream-review` currently have no package-level `SOURCES.md` or license notice. Their ownership/source basis remains unestablished by the available records, so they are excluded from the new root MIT grant pending clarification. This does not assert that they lack permission under any other applicable terms.
 
 Research citations are not bundled dependencies or permission grants. In particular, the [delivery record](skills/workflow-delivery/SOURCES.md#research-only-ownershipfrontier-evidence--no-titus-text-reused) says no Titus text/template was copied because no covering grant was established. The [writing record](skills/writing-authenticity/SOURCES.md#research-only-inputs-and-disposition) separately identifies unlicensed/unknown-grant and GPL-3.0 research/rejection inputs; it does not identify their code or prose as incorporated into KitShift.
