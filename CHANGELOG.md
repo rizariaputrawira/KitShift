@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Aligned the omp configuration template with the existing local profile: updated slow and plan model roles, reset-redemption settings, setup version and automatic-update setting. The local configuration was left untouched.
+  - Verification: repository and local configuration matched byte-for-byte, and the local managed-update dry run passed. No model availability or runtime behavior was checked.
+
 - Added independently authored `ui-desktop` guidance for project-owned, isolated native UI verification and routed authorized operator-labeled UI journeys through browser or desktop procedures without bypassing consent. Added the skill to the usage catalogue and provenance inventory.
   - Verification: disposable omp and agy bundles contained byte-identical guidance and desktop skill files; package names and both relative links resolved. In this source-loaded session, an isolated local browser showed `Reserved: orchid`, then `Reserved: iris`, while publication remained `Not published`; the approval button was not clicked. A disposable Xvfb/Zenity project runner captured `orchid` from the native dialog and asserted exit 0. Its first attempt failed with X11 `BadMatch` before the fixture was corrected to wait for the window to become viewable. A separate empty project had no desktop runner, so its native result remained unverified while the independent browser check ran.
   - Limits: bundle integration and this fixture exercise do not establish native registration, live-provider behavior, generalized model compliance, comparative improvement, or support for other operating systems.

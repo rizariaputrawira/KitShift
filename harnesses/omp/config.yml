@@ -7,9 +7,9 @@ theme:
 modelRoles:
   smol: openai-codex/gpt-6-luna:low
   default: openai-codex/gpt-6.1-terra:high
-  slow: openai-codex/gpt-6.1-sol:high
+  slow: openai-codex/gpt-6.2-sol:high
   commit: openai-codex/gpt-6-luna
-  plan: openai-codex/gpt-6.1-sol
+  plan: openai-codex/gpt-6.2-sol
 cycleOrder:
   - smol
   - default
@@ -75,14 +75,17 @@ extendedContext: false
 compaction:
   enabled: true
 codexResets:
-  autoRedeem: "no"
+  autoRedeem5h: "no"
+  autoRedeemWeekly: "no"
 telemetry:
   otlpExportEnabled: false
 task:
   showResolvedModelBadge: true
-setupVersion: 2
+setupVersion: 3
 skills:
   enableAgentsUser: false
   enableAgentsProject: false
 browser:
   enabled: false
+update:
+  auto: false
