@@ -94,6 +94,8 @@ Local ownership simplification: `SKILL.md` routes baseline and plan review to `r
 
 The environment-preflight procedure in `references/documentation-baseline.md` and its conditional entrypoint/planning/autonomous-delivery/resumption pointers are original local authorship. They bind requirement-derived prerequisites and inspection-first observations to consuming actions/proofs, preserve current authority/privacy and whole-boundary information readiness, and hold only dependent work. They add no skill, runtime, status schema, capability activation or cross-cutting policy owner. Existing source mappings and full notices are unchanged.
 
+The continuous authorized-work guidance, due-now baseline distinction and combined readiness/coverage record are original local adaptations of the existing workflow. They retain native and explicit project/user gates, whole-boundary implementation and proof readiness, and later affected-owner reconciliation; they add no upstream expression, runtime or approval mechanism. Existing pinned mappings and full notices remain unchanged.
+
 The optional execution-mode guidance is historically informed by research of the OMP 18.8.9 [Vibe contract](https://github.com/can1357/oh-my-pi/blob/fa5ff4a3a977a28b93d025f4cf50f046e019f18c/docs/vibe-mode.md) and [runtime](https://github.com/can1357/oh-my-pi/blob/fa5ff4a3a977a28b93d025f4cf50f046e019f18c/packages/coding-agent/src/vibe/runtime.ts); no upstream instruction body was copied. This historical source basis is retained as provenance, not as a current host capability or runtime guarantee. Current host interfaces and permissions govern execution.
 
 ### Environment-preflight assessment — 2026-11-17
