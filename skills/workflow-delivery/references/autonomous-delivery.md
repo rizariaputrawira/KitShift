@@ -20,9 +20,9 @@ Use [specification](specification.md) for synthesis/content and [documentation b
 
 Inspect current facts and existing owners before questioning the user. Select applicable information for the complete authorized boundary and reuse substantive owners. Do not manufacture a BRD/PRD/SRS file stack or generate the entire catalog merely because the app is large.
 
-Continue authorized document generation when its information prerequisites are ready: the user need not separately invoke requirements, architecture, contracts, design, test planning, release/recovery planning or run-guide drafting. Required information still precedes app code. Draft prerequisite-independent sections together where useful; do not fill consequential gaps with invented stakeholder answers, business research, regulations, targets, approvals or test results.
+Continue authorized document generation when its information prerequisites are ready: the user need not separately invoke requirements, architecture, contracts, design, test planning, release/recovery planning or run-guide drafting. Apply the baseline's [due-now rule](documentation-baseline.md#select-and-prepare-the-baseline) to decide what must precede app code; a later-only run guide is not required up front unless an explicit obligation makes it due. Draft prerequisite-independent sections together where useful; do not fill consequential gaps with invented stakeholder answers, business research, regulations, targets, approvals or test results.
 
-Batch currently answerable consequential choices into a short native interaction with recommendations and tradeoffs. Do not combine dependent questions or promise that no later material decision can arise. Review the substantive applicable baseline and implementation plan together; use existing native approval once where required, without per-document signoffs or another approval for the exact already-authorized scope. Under read-only planning, return proposed content only through the allowed channel.
+Batch currently answerable consequential choices into a short native interaction with recommendations and tradeoffs. Do not combine dependent questions or promise that no later material decision can arise. Follow [self-check and host proposal](planning.md#self-check-and-host-proposal) for joint review and native approval. Under read-only planning, return proposed content only through the allowed channel.
 
 Persist required reviewed baseline content within current authority before app code. A feasible first tracer does not replace full-boundary readiness.
 
@@ -36,7 +36,7 @@ Use [verification](verification.md) for actual behavior proof, inspected results
 
 When no specialized native orchestration is selected or available, main can deliver the same authorized outcome through ordinary available tools and existing integration-owner contracts. No other harness, eval, worker count, provider/model switch or installation is required.
 
-After a sufficient stage exit or slice return, main proceeds to the next ready authorized action instead of asking for routine stage advancement. Host restrictions and prerequisites still bind; Markdown does not enforce execution.
+Follow the entrypoint's [reporting and interruption](../SKILL.md#reporting-and-interruption) rule for advancing ready authorized work. Host restrictions and prerequisites still bind; Markdown does not enforce execution.
 
 ## Progress, blockers, pause, and resume
 

@@ -17,6 +17,12 @@ These paths describe existing contracts, not a mandatory pipeline.
 | Explicit or project-required documentation-first delivery | Use [workflow-delivery](skills/workflow-delivery/SKILL.md) for whole-boundary readiness, authorized execution, proof and reconciliation. For the chosen autonomous branch, see [autonomous delivery](skills/workflow-delivery/references/autonomous-delivery.md); on omp, see its [native orchestration path](harnesses/omp/MAGIC-KEYWORDS.md#documentation-first-delivery-with-native-orchestration). | Observed proof and reconciliation, or a named blocker. |
 | Consequential merge, release or install | Assess [human acceptance gates](#human-acceptance-gates). | Readiness is not authority for the external action. |
 
+For a reusable local-work prompt:
+
+> Implement [outcome] and verify it locally. Use existing requirements and the lightest permitted plan. Don’t create planning documents unless the project requires them. Once authorized, continue through in-scope fixes, checks, and necessary doc updates without asking me to advance. Tell me if a material choice, missing prerequisite, or required approval blocks work. Don’t commit, push, deploy, or install.
+
+Local evidence review is agent work unless a human signoff is actually required.
+
 Coordination and documentation-first delivery compose only when both apply. A new app, size, handoff or native shortcut alone does not select a baseline.
 
 ## Responsibility to native identity
