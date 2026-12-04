@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Clarified that “use best practice” delegates routine choices so ordinary work can continue without repeated confirmations. Material decisions, native approvals, and explicit pauses still apply.
+
 - Aligned the omp configuration template with the existing local profile: updated slow and plan model roles, reset-redemption settings, setup version and automatic-update setting. The local configuration was left untouched.
   - Verification: repository and local configuration matched byte-for-byte, and the local managed-update dry run passed. No model availability or runtime behavior was checked.
 

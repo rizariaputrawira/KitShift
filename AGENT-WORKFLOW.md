@@ -18,9 +18,11 @@ These paths describe existing contracts, not a mandatory pipeline.
 | Parallel SDLC authoring (opt-in) | Use [docs-engineering author](skills/docs-engineering/SKILL.md#author-scope) to draft the applicable documents together. | Save the consistent set when delegated or after owner review. |
 | Consequential merge, release or install | Assess [human acceptance gates](#human-acceptance-gates). | Readiness is not authority for the external action. |
 
-For a reusable local-work prompt:
+For ordinary local work, state the result you want and let the agent choose the approach:
 
-> Implement [outcome] and verify it locally. Use existing requirements and the lightest permitted plan. Don’t create planning documents unless the project requires them. Once authorized, continue through in-scope fixes, checks, and necessary doc updates without asking me to advance. Tell me if a material choice, missing prerequisite, or required approval blocks work. Don’t commit, push, deploy, or install.
+> Fix [problem] using best practice and verify it locally.
+
+[“Use best practice” delegates routine choices, not new permissions.](guidance/APPEND_SYSTEM.md#scope-authorization-and-questions)
 
 Local evidence review is agent work unless a human signoff is actually required.
 
