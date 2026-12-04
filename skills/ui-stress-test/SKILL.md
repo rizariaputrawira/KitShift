@@ -12,7 +12,7 @@ and the complete [MIT notice](LICENSE.emil).
 
 When invoked without a specific question, briefly offer the available scope: inspect and propose cases, or build an authorized development-only harness and report rendered findings. Do not send a greeting-only response that prevents useful scope selection.
 
-Inspect a requested UI against a baseline and plausible, contract-backed named cases, then report supported findings. An authorized harness should reuse the project's existing fixture/story/test boundary; a new two-dataset toggle is not mandatory. This skill does not redesign the component (`ui-prototyping` is explicit-only divergent exploration), critique taste (`ui-design`), or automatically expand into motion diff review (`ui-web-motion`).
+Inspect a requested UI against a baseline and plausible, contract-backed named cases, then report supported findings. An authorized harness should reuse the project's existing fixture/story/test boundary; a new two-dataset toggle is not mandatory. This skill does not redesign the component (`ui-design-variants` is explicit-only divergent exploration), critique taste (`ui-design`), or automatically expand into motion diff review (`ui-web-motion`).
 
 ## Operating Posture
 

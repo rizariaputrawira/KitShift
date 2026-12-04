@@ -11,4 +11,4 @@ Choose this branch when the question concerns behavior, state transitions, data 
 
 Completion means the question, runnable artifact, observable state, representative scenarios, evidence, and current verdict are clear. If the question needs a framework/server or other broader effect, explain the constraint and obtain the necessary authorization before that effect; do not silently omit a requested behavior.
 
-For UI appearance questions, use the [UI variation branch](../ui-prototyping/SKILL.md) instead.
+For UI appearance questions, use the [UI variation branch](../ui-design-variants/SKILL.md) instead.

@@ -5,7 +5,7 @@ description: "Review source and dependency licenses, compliance obligations, ret
 
 # Source license review
 
-Review licensing evidence read-only, not legal clearance. For artifact metadata, watermark or authorship-indicator questions without a license question, load [content-provenance-audit](../content-provenance-audit/SKILL.md) instead. Technical security intake remains with [security-intake](../security-intake/SKILL.md); do not substitute a license inventory for that review.
+Review licensing evidence read-only, not legal clearance. For artifact metadata, watermark or authorship-indicator questions without a license question, load [content-provenance-audit](../content-provenance-audit/SKILL.md) instead. Technical security intake remains with [security-adoption-review](../security-adoption-review/SKILL.md); do not substitute a license inventory for that review.
 
 For explanations, choosing a project license, adding license files or changing licensing terms, read [content-software-licensing](../content-software-licensing/SKILL.md). This review remains read-only.
 

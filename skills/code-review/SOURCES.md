@@ -28,7 +28,7 @@ All procedures operate within applicable host/user permissions. Their instructio
 
 ## Local independent-review refinement — 2026-10-25
 
-`references/review-brief.md` now makes requested/required independence explicit: use a fresh permitted reviewer, supply the original criteria and inspectable comparison/evidence, and keep implementer explanations as claims rather than pressure to approve. Changed material is reviewed on its current basis; no runtime one-shot policy, mandatory review fleet or unsteerable session is asserted. This is original local wording extending the existing source-inspecting brief. The pinned research-only basis and scoped assessment are maintained by the [delivery evidence owner](../workflow-delivery/SOURCES.md); no OmO prompt/code is redistributed. Existing adopted source mappings and full notices remain unchanged.
+`references/review-brief.md` now makes requested/required independence explicit: use a fresh permitted reviewer, supply the original criteria and inspectable comparison/evidence, and keep implementer explanations as claims rather than pressure to approve. Changed material is reviewed on its current basis; no runtime one-shot policy, mandatory review fleet or unsteerable session is asserted. This is original local wording extending the existing source-inspecting brief. The pinned research-only basis and scoped assessment are maintained by the [delivery evidence owner](../workflow-docs-first-delivery/SOURCES.md); no OmO prompt/code is redistributed. Existing adopted source mappings and full notices remain unchanged.
 
 
 ## Evidence limits

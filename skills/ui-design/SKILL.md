@@ -96,7 +96,7 @@ After an authorized init, resume the original request without repeating context 
 
 **Never repair drift as a side effect of a design task.** Report `CONTEXT_STALE` findings; act only on corrections within current user authority. A helper's severity label or next-write behavior is not consent to an unrelated repair.
 
-When a web task needs actual browser interaction or rendered-page evidence, use the available browser interface consistent with its configured preference; see [browser interaction guidance](../ui-browser/SKILL.md). An explicitly selected Live workflow also uses its documented helper/session protocol within the same authority boundary.
+When a web task needs actual browser interaction or rendered-page evidence, use the available browser interface consistent with its configured preference; see [browser interaction guidance](../ui-browser-inspection/SKILL.md). An explicitly selected Live workflow also uses its documented helper/session protocol within the same authority boundary.
 
 ## Local selective references
 

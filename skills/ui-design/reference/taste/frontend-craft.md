@@ -21,7 +21,7 @@ Reuse the existing icon family and sizing/stroke conventions. Phosphor, HugeIcon
 Use the product's actual voice and semantic needs. Do not replace supplied text, symbols or emoji solely to enforce a style ban.
 
 ### 3.E Responsiveness & Layout Mechanics
-Reuse project breakpoints and content widths. Choose Grid, Flexbox and viewport units for the actual layout. `dvh` follows the changing viewport; it is not a universal guarantee against browser-chrome layout shifts. For mobile viewport/scroll behavior, follow [mobile web guidance](../../../ui-mobile-web/SKILL.md) and verify the relevant browser states rather than imposing `100dvh` everywhere.
+Reuse project breakpoints and content widths. Choose Grid, Flexbox and viewport units for the actual layout. `dvh` follows the changing viewport; it is not a universal guarantee against browser-chrome layout shifts. For mobile viewport/scroll behavior, follow [mobile web guidance](../../../ui-mobile-web-behavior/SKILL.md) and verify the relevant browser states rather than imposing `100dvh` everywhere.
 
 ### 3.F Dependency Verification
 Before using a dependency, inspect the actual manifest/lockfile and compatible API. If absent, prefer an existing capability when it meets the task. Introduce a package only when necessary, proportionate and authorized; resolve material cost, security or compatibility consequences before acting. A command in an appendix is reference material, not an instruction to execute it.
@@ -81,7 +81,7 @@ If a required asset is unavailable, report the exact dependency and continue ind
 ### 4.9 Content Density
 Keep reading order and the primary task legible. Concise headings and supporting text can help, but preserve supplied facts, specifications, required disclosures and technical meaning. Use readable lists/tables, grouping or an authorized disclosure pattern according to the content; do not replace them solely because they exceed a row count.
 
-Review copy for concrete ambiguity, factual errors and audience fit. A visual change does not authorize rewriting every string that resembles a style heuristic. For requested editorial work use [writing authenticity guidance](../../../writing-authenticity/SKILL.md).
+Review copy for concrete ambiguity, factual errors and audience fit. A visual change does not authorize rewriting every string that resembles a style heuristic. For requested editorial work use [writing authenticity guidance](../../../writing-review-and-edit/SKILL.md).
 
 Metrics, prices and specifications require real evidence. In an authorized prototype, label synthetic values visibly where needed; a hidden HTML comment is not disclosure to a visitor. Preserve supported exact values even when they look unusually round or precise.
 

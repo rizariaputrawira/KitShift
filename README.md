@@ -104,12 +104,12 @@ The [complete skill catalogue](SKILL-USAGE.md) lists the skills, invocation guid
 
 For optional omp prompt controls, read [magic keywords](harnesses/omp/MAGIC-KEYWORDS.md). These are version-specific runtime shortcuts, not requirements or activation words embedded in shared skills.
 
-For explicitly selected autonomous documentation-first delivery, the [shared policy](skills/workflow-delivery/references/autonomous-delivery.md) carries applicable document generation through authorized implementation, proof and reconciliation without routine stage-advance prompts. On omp, use the [native orchestration shortcut](harnesses/omp/MAGIC-KEYWORDS.md#documentation-first-delivery-with-native-orchestration); KitShift supplies passive readiness/acceptance guidance, not another runtime. A native keyword or coordination alone does not opt into the documentation baseline.
+For explicitly selected autonomous documentation-first delivery, the [shared policy](skills/workflow-docs-first-delivery/references/autonomous-delivery.md) carries applicable document generation through authorized implementation, proof and reconciliation without routine stage-advance prompts. On omp, use the [native orchestration shortcut](harnesses/omp/MAGIC-KEYWORDS.md#documentation-first-delivery-with-native-orchestration); KitShift supplies passive readiness/acceptance guidance, not another runtime. A native keyword or coordination alone does not opt into the documentation baseline.
 
-For agy helper commands and limits, read the [task](skills/workflow-todo/references/agy-usage.md), [search](skills/code-search/references/agy-usage.md), or [notebook](skills/code-python/references/agy-usage.md) companion. On omp, use the native tools through their current schemas. The helpers provide selected capabilities, not complete behavioral parity with omp.
+For agy helper commands and limits, read the [task](skills/workflow-task-tracking/references/agy-usage.md), [search](skills/code-search/references/agy-usage.md), or [notebook](skills/code-python-and-notebooks/references/agy-usage.md) companion. On omp, use the native tools through their current schemas. The helpers provide selected capabilities, not complete behavioral parity with omp.
 
 
-For local-file exploration and question-to-report work, `kitshift-data-analyst` combines an enabled external `data-analysis` owner with [code-python's execution/artifact handoff](skills/code-python/references/local-analysis.md). KitShift supplies the local execution contract, not a duplicate methods skill or an analysis application. Jupyter is optional: authorized plain-Python scripts can produce tables and offline reports when it is inaccessible; an explicitly required executed notebook remains a separately reported gap. Missing analysis guidance holds that branch while preparation and matching remain usable.
+For local-file exploration and question-to-report work, `kitshift-data-analyst` combines an enabled external `data-analysis` owner with [code-python-and-notebooks's execution/artifact handoff](skills/code-python-and-notebooks/references/local-analysis.md). KitShift supplies the local execution contract, not a duplicate methods skill or an analysis application. Jupyter is optional: authorized plain-Python scripts can produce tables and offline reports when it is inaccessible; an explicitly required executed notebook remains a separately reported gap. Missing analysis guidance holds that branch while preparation and matching remain usable.
 
 Original synthetic inputs and the bounded [local-analysis assessment recipe](tests/fixtures/local-analysis/README.md) cover offline reports, notebook freshness/failure and a disabled analysis owner. Generated reports/scripts remain disposable; the fixtures are not an analysis runtime or native-dispatch proof.
 
@@ -117,11 +117,11 @@ For license selection, creating license files, contributor rights and license ch
 
 ### Skill naming
 
-Canonical skill directory names match the frontmatter `name` in their `SKILL.md` and normally start with a functional domain: `agent-`, `code-`, `content-`, `data-`, `docs-`, `git-`, `security-`, `ui-`, `workflow-`, or `writing-`. The KitShift data skills use the `kitshift-data-` prefix.
+Canonical skill directory names match the frontmatter `name` in their `SKILL.md` and use the domain plus what the skill does or produces. They normally start with a functional domain: `agent-`, `code-`, `content-`, `data-`, `docs-`, `git-`, `security-`, `ui-`, `workflow-`, or `writing-`. The KitShift data skills use the `kitshift-data-` prefix.
 
 Harness-specific companions use `references/<harness>-<topic>.md`, with lowercase harness IDs `omp` and `agy` and kebab-case topics: `omp-compatibility.md`, `agy-compatibility.md`, and `agy-usage.md`. Use **Oh My Pi (`omp`)** and **Antigravity CLI (`agy`)** consistently in host-selection labels. Shared procedures stay in the entrypoint or shared reference; load a companion only for its named host and operation. Do not create empty counterpart files merely for symmetry or rename retained upstream source paths.
 
-Request a skill by its canonical name in ordinary language. Use `skill://<name>` or `/skill:<name>` only where the selected host supports that interface; these are not portable requirements. See [SKILL-USAGE.md](SKILL-USAGE.md#how-to-use-this-guide) for invocation guidance and [migrating older skill names](#migrating-older-skill-names) only if your installation still has pre-prefix names.
+Request a skill by its canonical name in ordinary language. Use `skill://<name>` or `/skill:<name>` only where the selected host supports that interface; these are not portable requirements. See [SKILL-USAGE.md](SKILL-USAGE.md#how-to-use-this-guide) for invocation guidance and [migrating older skill names](#migrating-older-skill-names) only if your installation still has retired names.
 
 ## MCP integrations
 
@@ -227,6 +227,25 @@ The installer does not remove old paths or obsolete manifest entries. Backups le
 
 Fresh installs omit these names:
 
+- `ui-prototyping` → `ui-design-variants`: explores competing UI designs and, when authorized, builds an isolated picker.
+- `workflow-project-setup` → `workflow-project-conventions`: configures tracker, triage, and document-location conventions, not general environment or repository setup.
+- `code-python` → `code-python-and-notebooks`: runs authorized Python and inspects or edits Jupyter notebooks.
+- `code-tdd` → `code-test-first-development`: implements requested test-first work; TDD and red-green-refactor remain description terms.
+- `docs-plan-review` → `docs-design-and-plan-review`: reviews consequential plans and explicitly requested fresh designs; does not implement.
+- `git-pr-work` → `git-prepare-pull-request`: prepares bounded implementation and PR material from supplied scope, without implying publication.
+- `git-triage` → `git-issue-pr-triage`: triages tracker issues and PRs, not local Git changes.
+- `security-intake` → `security-adoption-review`: reviews supplied tooling, bundles, or dependencies for potential adoption or update without approving or running them.
+- `security-review` → `security-diff-review`: reviews a supplied diff or bounded base/head change for security risks.
+- `ui-browser` → `ui-browser-inspection`: interacts with a real browser to inspect and verify rendered behavior.
+- `ui-desktop` → `ui-desktop-verification`: drives and verifies authorized native desktop journeys.
+- `ui-mobile-web` → `ui-mobile-web-behavior`: fixes mobile browser/PWA behavior, not general mobile development.
+- `ui-sonner` → `ui-sonner-toasts`: sets up, uses, styles, or diagnoses Sonner notifications.
+- `workflow-brainstorming` → `workflow-design-discovery`: resolves uncertainty about design or behavior, stress-tests decisions and supports requested design plus fresh review.
+- `workflow-delivery` → `workflow-docs-first-delivery`: delivers with an explicitly selected or required documentation baseline, not ordinary implementation.
+- `workflow-handoff` → `workflow-handoff-export`: creates a portable snapshot or proposes its contents read-only; `workflow-handoff-read` remains separate.
+- `workflow-todo` → `workflow-task-tracking`: tracks lifecycle and evidence through native or packaged tools, not just a to-do list.
+- `workflow-wizard` → `workflow-shell-wizard-authoring`: authors reviewed interactive shell wizards for human-only steps; does not run the steps.
+- `writing-authenticity` → `writing-review-and-edit`: reviews or edits prose for clarity, fit, and voice; not authorship or AI detection.
 - `workflow-skill-selection`: ask “Which skill or workflow fits this task?”
 - `writing-explanation`: ask “Re-explain your previous point in plain language.”
 - `code-implementation`: ask “Implement the approved change,” or “Implement this settled spec and its dependency-linked work items.”
@@ -235,7 +254,7 @@ Fresh installs omit these names:
 - `workflow-wayfinder` → `workflow-project-planning`: request a decision map.
 - `ui-taste-frontend` → `ui-design`: request marketing-site or portfolio work.
 
-Managed updates retain the old files and their manifest records. For an existing omp or agy target, preview and apply the normal managed update for the actual target. Then move only old directories that are present from its installed `skills/` root to unused backups outside all discovery roots, preserving their local edits and `.kitshift-manifest.json`, and reload the host. Missing paths need no action. Do not rename an old directory into the new managed path or overwrite a backup. Applying an update alone does not retire the old names. Normal installer conflict behavior still applies.
+Managed updates retain the old files and their manifest records. For an existing omp or agy target, preview and apply the normal managed update for the actual target. Then move only old directories that are present from its installed `skills/` root to unused backups outside all discovery roots, preserving their local edits and `.kitshift-manifest.json`, and reload the selected host. Missing paths need no action; fresh installs have no migration. Update saved invocations, pinned paths and local host guidance using retired names to the new identities. Do not rename an old directory into the new managed path or overwrite a backup. Existing local content at a new path remains subject to normal unmanaged conflict checks; do not delete, overwrite or rename it to force an update. Applying an update alone does not retire the old names.
 
 ### Troubleshooting
 
@@ -354,21 +373,21 @@ This is a mixed-source collection, not a claim that every skill is original KitS
 
 | Source | Scope in KitShift | Local evidence and bundled license |
 |---|---|---|
-| [Matt Pocock skills](https://github.com/mattpocock/skills) | The [Matt Pocock adoption mapping](#matt-pocock-adoption-mapping), plus earlier Matt-derived specification/planning material in `workflow-delivery`. Mixed-source owners retain their other notices too. | MIT: [full notice](skills/code-architecture/LICENSE.matt), [current source mapping](skills/code-architecture/SOURCES.md), and [historical delivery mappings](skills/workflow-delivery/SOURCES.md). The active pin does not replace every historical baseline. |
-| [Superpowers — obra / Jesse Vincent](https://github.com/obra/superpowers) | `agent-guidance`, `code-debugging`, `code-review`, `code-tdd`, `workflow-brainstorming`, and `workflow-delivery`. Selected procedures, not the upstream plugin. | MIT: [full notice](skills/agent-guidance/LICENSE.superpowers), [guidance source map](skills/agent-guidance/SOURCES.md), and [delivery source map](skills/workflow-delivery/SOURCES.md). |
-| [Open GSD](https://github.com/open-gsd/gsd-core) | `docs-engineering`, `docs-plan-review`, `workflow-delivery`, `workflow-handoff`, `workflow-handoff-read`, and `workflow-retrospective`. Adapted documentation, verification, handoff, and learning procedures—not the GSD runtime. | MIT: [full notice](skills/docs-engineering/LICENSE.gsd), [documentation sources](skills/docs-engineering/SOURCES.md), and [retrospective sources](skills/workflow-retrospective/SOURCES.md). |
+| [Matt Pocock skills](https://github.com/mattpocock/skills) | The [Matt Pocock adoption mapping](#matt-pocock-adoption-mapping), plus earlier Matt-derived specification/planning material in `workflow-docs-first-delivery`. Mixed-source owners retain their other notices too. | MIT: [full notice](skills/code-architecture/LICENSE.matt), [current source mapping](skills/code-architecture/SOURCES.md), and [historical delivery mappings](skills/workflow-docs-first-delivery/SOURCES.md). The active pin does not replace every historical baseline. |
+| [Superpowers — obra / Jesse Vincent](https://github.com/obra/superpowers) | `agent-guidance`, `code-debugging`, `code-review`, `code-test-first-development`, `workflow-design-discovery`, and `workflow-docs-first-delivery`. Selected procedures, not the upstream plugin. | MIT: [full notice](skills/agent-guidance/LICENSE.superpowers), [guidance source map](skills/agent-guidance/SOURCES.md), and [delivery source map](skills/workflow-docs-first-delivery/SOURCES.md). |
+| [Open GSD](https://github.com/open-gsd/gsd-core) | `docs-engineering`, `docs-design-and-plan-review`, `workflow-docs-first-delivery`, `workflow-handoff-export`, `workflow-handoff-read`, and `workflow-retrospective`. Adapted documentation, verification, handoff, and learning procedures—not the GSD runtime. | MIT: [full notice](skills/docs-engineering/LICENSE.gsd), [documentation sources](skills/docs-engineering/SOURCES.md), and [retrospective sources](skills/workflow-retrospective/SOURCES.md). |
 | [Ponytail — DietrichGebert](https://github.com/DietrichGebert/ponytail) | `code-simplicity` and its review/debt references. | MIT: [full notice](skills/code-simplicity/LICENSE.ponytail) and [resolved current provenance, adopted source pin, and adaptations](skills/code-simplicity/SOURCES.md). Reconciled against the official source; historical import limits are retained separately. |
-| [Emil Kowalski skills](https://github.com/emilkowalski/skills) | `code-swift-development`, `ui-expo-motion`, `ui-gesture-design`, `ui-library-selection`, `ui-mobile-web`, `ui-prototyping`, `ui-sonner`, `ui-stress-test`, and `ui-web-motion`. | MIT: [full notice](skills/code-swift-development/LICENSE.emil), [Swift sources](skills/code-swift-development/SOURCES.md), and [dual-source UI-prototyping record](skills/ui-prototyping/SOURCES.md). UI prototyping retains both [Emil](skills/ui-prototyping/LICENSE.emil) and [Matt](skills/ui-prototyping/LICENSE.matt) notices. |
+| [Emil Kowalski skills](https://github.com/emilkowalski/skills) | `code-swift-development`, `ui-expo-motion`, `ui-gesture-design`, `ui-library-selection`, `ui-mobile-web-behavior`, `ui-design-variants`, `ui-sonner-toasts`, `ui-stress-test`, and `ui-web-motion`. | MIT: [full notice](skills/code-swift-development/LICENSE.emil), [Swift sources](skills/code-swift-development/SOURCES.md), and [dual-source UI-prototyping record](skills/ui-design-variants/SOURCES.md). UI prototyping retains both [Emil](skills/ui-design-variants/LICENSE.emil) and [Matt](skills/ui-design-variants/LICENSE.matt) notices. |
 | [Taste family — Leonxlnx](https://github.com/Leonxlnx/taste-skill) | `ui-brand-concepts`, `ui-image-generation`, `ui-image-to-code`, `ui-stitch-design-input`, and passive marketing references in `ui-design` adapted from the expanded Taste baseline. | MIT: [Leonxlnx notice](skills/ui-design/reference/taste/LICENSE.leonxlnx), [brand notice](skills/ui-brand-concepts/LICENSE.taste), [image-source mappings](skills/ui-image-generation/SOURCES.md), [Stitch evidence](skills/ui-stitch-design-input/SOURCES.md), and [expanded Taste evidence](skills/ui-design/reference/taste/SOURCES.md). |
 | [Taste Skill — tasteskill/tasteskill](https://github.com/tasteskill/tasteskill) | Retained shorter-source comparison for the passive `ui-design` Taste references, not the identified complete expanded baseline. | MIT, copyright jeettrench: [full notice](skills/ui-design/reference/taste/LICENSE.taste) and [source distinction](skills/ui-design/reference/taste/SOURCES.md). Both Taste notices remain; neither establishes an ownership transfer. |
 | [Impeccable — Paul Bakaus](https://github.com/pbakaus/impeccable) | `ui-design`, its command references, and bundled helper material, subject to the nested notices below. | Apache-2.0: [full license](skills/ui-design/LICENSE), [entrypoint comparison pin](skills/ui-design/SKILL.md), and [attribution/modification notices](skills/ui-design/NOTICE.md). |
 | [Platform Design Skills — ehmo](https://github.com/ehmo/platform-design-skills) | The iOS/Android references retained inside `ui-design`; separately attributed from Impeccable. | MIT: [full notice](skills/ui-design/LICENSE.platform-design-skills) and [nested attribution](skills/ui-design/NOTICE.md#platform-design-skills). This does not grant rights to all platform documentation, fonts, or trademarks. |
 | [modern-screenshot — qq15725/modern-screenshot](https://github.com/qq15725/modern-screenshot) | `ui-design/scripts/modern-screenshot.umd.js`; the local record identifies an exact-byte match to `modern-screenshot@4.7.0`. | MIT, copyright wxm: [full notice](skills/ui-design/LICENSE.modern-screenshot) and [version/hash evidence and limits](skills/ui-design/NOTICE.md#retained-helper-and-data-limits). This is not a dependency-completeness or security verdict. |
 | [Cloudflare Security Audit](https://github.com/cloudflare/security-audit-skill) | `security-audit` and its adapted audit references. | MIT: [full notice](skills/security-audit/LICENSE.cloudflare) and [source map](skills/security-audit/SOURCES.md). |
-| [NVIDIA SkillSpector](https://github.com/NVIDIA/SkillSpector) | `security-intake` and its source-only checklist; the scanner/install workflow is not included. | Apache-2.0: [full license](skills/security-intake/LICENSE.skillspector) and [attribution/modification record](skills/security-intake/SOURCES.md). |
-| [Anthropic Security Review](https://github.com/anthropics/claude-code-security-review) | `security-review` and its adapted review guidance, not the upstream execution pipeline. | MIT: [full notice](skills/security-review/LICENSE.anthropic) and [source map](skills/security-review/SOURCES.md). |
+| [NVIDIA SkillSpector](https://github.com/NVIDIA/SkillSpector) | `security-adoption-review` and its source-only checklist; the scanner/install workflow is not included. | Apache-2.0: [full license](skills/security-adoption-review/LICENSE.skillspector) and [attribution/modification record](skills/security-adoption-review/SOURCES.md). |
+| [Anthropic Security Review](https://github.com/anthropics/claude-code-security-review) | `security-diff-review` and its adapted review guidance, not the upstream execution pipeline. | MIT: [full notice](skills/security-diff-review/LICENSE.anthropic) and [source map](skills/security-diff-review/SOURCES.md). |
 
-Additional PR-writing attribution is recorded for [Dex Horthy / Humanlayer's `show-me`](https://github.com/humanlayer/skills/blob/main/plugins/show-me/skills/show-me/SKILL.md) in [the PR source record](skills/git-pr-work/SOURCES.md). Humanlayer's [current upstream license](https://raw.githubusercontent.com/humanlayer/skills/main/LICENSE) is MIT, but the local record links a moving source rather than an immutable imported revision and no separately pinned Humanlayer notice is retained. The root KitShift license and Matt's retained notice do not resolve that historical rights/notice gap or relicense the Humanlayer-derived portions.
+Additional PR-writing attribution is recorded for [Dex Horthy / Humanlayer's `show-me`](https://github.com/humanlayer/skills/blob/main/plugins/show-me/skills/show-me/SKILL.md) in [the PR source record](skills/git-prepare-pull-request/SOURCES.md). Humanlayer's [current upstream license](https://raw.githubusercontent.com/humanlayer/skills/main/LICENSE) is MIT, but the local record links a moving source rather than an immutable imported revision and no separately pinned Humanlayer notice is retained. The root KitShift license and Matt's retained notice do not resolve that historical rights/notice gap or relicense the Humanlayer-derived portions.
 
 #### Matt Pocock adoption mapping
 
@@ -388,26 +407,26 @@ This adoption added 13 skills and merged into 11 existing owners, for 24 adoptio
 | `codebase-design`, `improve-codebase-architecture` | [code-architecture](skills/code-architecture/SKILL.md) |
 | `diagnosing-bugs` | [code-debugging](skills/code-debugging/SKILL.md) |
 | `domain-modeling` | [docs-domain-modeling](skills/docs-domain-modeling/SKILL.md) |
-| `grill-with-docs`, `grill-me`, `grilling` | [workflow-brainstorming](skills/workflow-brainstorming/SKILL.md) |
-| `implement`, `implement-spec` | [Ordinary implementation](guidance/APPEND_SYSTEM.md#scope-authorization-and-questions); [whole-spec implementation](skills/workflow-delivery/references/implementation-brief.md#whole-spec-implementation) |
-| `pr` | [git-pr-work](skills/git-pr-work/SKILL.md) |
-| `prototype` | [code-prototyping](skills/code-prototyping/SKILL.md) for logic/state questions; [ui-prototyping](skills/ui-prototyping/SKILL.md) for UI alternatives |
+| `grill-with-docs`, `grill-me`, `grilling` | [workflow-design-discovery](skills/workflow-design-discovery/SKILL.md) |
+| `implement`, `implement-spec` | [Ordinary implementation](guidance/APPEND_SYSTEM.md#scope-authorization-and-questions); [whole-spec implementation](skills/workflow-docs-first-delivery/references/implementation-brief.md#whole-spec-implementation) |
+| `pr` | [git-prepare-pull-request](skills/git-prepare-pull-request/SKILL.md) |
+| `prototype` | [code-prototyping](skills/code-prototyping/SKILL.md) for logic/state questions; [ui-design-variants](skills/ui-design-variants/SKILL.md) for UI alternatives |
 | `research` | [workflow-research](skills/workflow-research/SKILL.md) |
 | `retro` | [workflow-retrospective](skills/workflow-retrospective/SKILL.md) |
-| `setup-matt-pocock-skills` | [workflow-project-setup](skills/workflow-project-setup/SKILL.md) |
-| `tdd` | [code-tdd](skills/code-tdd/SKILL.md) |
+| `setup-matt-pocock-skills` | [workflow-project-conventions](skills/workflow-project-conventions/SKILL.md) |
+| `tdd` | [code-test-first-development](skills/code-test-first-development/SKILL.md) |
 | `to-spec` | [workflow-project-planning: specification](skills/workflow-project-planning/references/specification.md) |
 | `to-tickets` | [workflow-project-planning: implementation tickets](skills/workflow-project-planning/references/implementation-tickets.md) |
-| `triage` | [git-triage](skills/git-triage/SKILL.md) |
+| `triage` | [git-issue-pr-triage](skills/git-issue-pr-triage/SKILL.md) |
 | `wayfinder` | [workflow-project-planning: decision map](skills/workflow-project-planning/references/decision-map.md) |
-| `wizard` | [workflow-wizard](skills/workflow-wizard/SKILL.md) |
-| `handoff` | [workflow-handoff](skills/workflow-handoff/SKILL.md) |
+| `wizard` | [workflow-shell-wizard-authoring](skills/workflow-shell-wizard-authoring/SKILL.md) |
+| `handoff` | [workflow-handoff-export](skills/workflow-handoff-export/SKILL.md) |
 | `teach` | [workflow-teaching](skills/workflow-teaching/SKILL.md) |
 | `to-questionnaire` | [workflow-questionnaire](skills/workflow-questionnaire/SKILL.md) |
 | `wait-what` | [Communication style](guidance/APPEND_SYSTEM.md#communication-style) |
 | `writing-for-agents` | [agent-guidance](skills/agent-guidance/SKILL.md) |
 
-Newly adopted descriptions use a compact `[Matt Pocock]` source tag followed by the capability's trigger. Merged skills retain combined contributor tags. Each adapted owner records its exact source paths, modifications, and full Matt Pocock MIT notice in `SOURCES.md` and `LICENSE.matt`; shared-guidance mappings are recorded by `agent-guidance` and `workflow-delivery`. Previous source records and notices remain.
+Newly adopted descriptions use a compact `[Matt Pocock]` source tag followed by the capability's trigger. Merged skills retain combined contributor tags. Each adapted owner records its exact source paths, modifications, and full Matt Pocock MIT notice in `SOURCES.md` and `LICENSE.matt`; shared-guidance mappings are recorded by `agent-guidance` and `workflow-docs-first-delivery`. Previous source records and notices remain.
 
 These adopted procedures are passive instructions packaged for both harnesses, not the upstream plugin or its executables. Explicit-only skills retain `disable-model-invocation: true`; merged owners retain their established exposure. Setup is only needed for the tracker/documentation operations that actually depend on it. No automatic commits, pushes, tracker publication, mandatory subagent topology, universal TDD, or implicit documentation-first baseline is adopted. Ask which skill fits for a recommendation; that request does not dispatch work.
 
@@ -434,15 +453,15 @@ These source comparisons do not prove original authorship, comprehensive rights 
 
 ### Local guidance and research-only references
 
-The records for [Git change status](skills/git-change-status/SOURCES.md), [commit-message guidance](skills/git-commit-message/SOURCES.md), [writing authenticity](skills/writing-authenticity/SOURCES.md), [content provenance audit](skills/content-provenance-audit/SOURCES.md), [source license review](skills/content-license-review/SOURCES.md), and [software licensing](skills/content-software-licensing/SOURCES.md) describe locally authored procedures and distinguish conceptual research from incorporated material. Their original KitShift material is covered by the [project license](#project-license); the grant does not extend to third-party research inputs.
+The records for [Git change status](skills/git-change-status/SOURCES.md), [commit-message guidance](skills/git-commit-message/SOURCES.md), [writing authenticity](skills/writing-review-and-edit/SOURCES.md), [content provenance audit](skills/content-provenance-audit/SOURCES.md), [source license review](skills/content-license-review/SOURCES.md), and [software licensing](skills/content-software-licensing/SOURCES.md) describe locally authored procedures and distinguish conceptual research from incorporated material. Their original KitShift material is covered by the [project license](#project-license); the grant does not extend to third-party research inputs.
 
-The [code-search](skills/code-search/SOURCES.md), [code-python](skills/code-python/SOURCES.md), and [workflow-todo](skills/workflow-todo/SOURCES.md) records identify the three helpers as locally authored and link the complete root [MIT notice](LICENSE). These package records describe their source and adaptation history; they do not replace the license text.
+The [code-search](skills/code-search/SOURCES.md), [code-python-and-notebooks](skills/code-python-and-notebooks/SOURCES.md), and [workflow-task-tracking](skills/workflow-task-tracking/SOURCES.md) records identify the three helpers as locally authored and link the complete root [MIT notice](LICENSE). These package records describe their source and adaptation history; they do not replace the license text.
 
-The independently authored [ui-desktop procedure](skills/ui-desktop/SOURCES.md) is covered by the root MIT notice; named third-party runners are not included in that grant.
+The independently authored [ui-desktop-verification procedure](skills/ui-desktop-verification/SOURCES.md) is covered by the root MIT notice; named third-party runners are not included in that grant.
 
-`ui-browser` and `workflow-upstream-review` currently have no package-level `SOURCES.md` or license notice. Their ownership/source basis remains unestablished by the available records, so they are excluded from the new root MIT grant pending clarification. This does not assert that they lack permission under any other applicable terms.
+`ui-browser-inspection` and `workflow-upstream-review` currently have no package-level `SOURCES.md` or license notice. Their ownership/source basis remains unestablished by the available records, so they are excluded from the new root MIT grant pending clarification. This does not assert that they lack permission under any other applicable terms.
 
-Research citations are not bundled dependencies or permission grants. In particular, the [delivery record](skills/workflow-delivery/SOURCES.md#research-only-ownershipfrontier-evidence--no-titus-text-reused) says no Titus text/template was copied because no covering grant was established. The [writing record](skills/writing-authenticity/SOURCES.md#research-only-inputs-and-disposition) separately identifies unlicensed/unknown-grant and GPL-3.0 research/rejection inputs; it does not identify their code or prose as incorporated into KitShift.
+Research citations are not bundled dependencies or permission grants. In particular, the [delivery record](skills/workflow-docs-first-delivery/SOURCES.md#research-only-ownershipfrontier-evidence--no-titus-text-reused) says no Titus text/template was copied because no covering grant was established. The [writing record](skills/writing-review-and-edit/SOURCES.md#research-only-inputs-and-disposition) separately identifies unlicensed/unknown-grant and GPL-3.0 research/rejection inputs; it does not identify their code or prose as incorporated into KitShift.
 
 ### Attribution and redistribution limits
 

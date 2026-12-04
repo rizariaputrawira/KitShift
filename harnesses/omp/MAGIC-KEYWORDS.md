@@ -69,7 +69,7 @@ Immutable primary sources:
 - [Keyword registry](https://github.com/can1357/oh-my-pi/blob/9058ab9d229663e229e2867824ba6df6f21e9e59/packages/coding-agent/src/modes/magic-keywords.ts): registered words and tool prerequisites.
 - [Native orchestration contract](https://github.com/can1357/oh-my-pi/blob/9058ab9d229663e229e2867824ba6df6f21e9e59/packages/coding-agent/src/prompts/system/orchestrate-notice.md): outcome ownership, continuation and main-only gates.
 
-For explicitly selected or project-required documentation-first app delivery, read [workflow-delivery](../../skills/workflow-delivery/SKILL.md); when autonomous delivery is selected, load its [shared delivery policy](../../skills/workflow-delivery/references/autonomous-delivery.md). A keyword alone does not select a documentation baseline. KitShift supplies product/document readiness and acceptance; the host supplies its available execution mechanisms.
+For explicitly selected or project-required documentation-first app delivery, read [workflow-docs-first-delivery](../../skills/workflow-docs-first-delivery/SKILL.md); when autonomous delivery is selected, load its [shared delivery policy](../../skills/workflow-docs-first-delivery/references/autonomous-delivery.md). A keyword alone does not select a documentation baseline. KitShift supplies product/document readiness and acceptance; the host supplies its available execution mechanisms.
 
 `orchestrate` is the recommended native shortcut for this large documented-app workflow when `task` is active and the keyword switches allow notice delivery. It already supplies decomposition, delegation, integration, verification and continued orchestration until completion or a genuine blocker. Follow that native contract rather than adding another autonomy runtime.
 
@@ -85,13 +85,13 @@ The fences below are documentation: type their contents as the user prompt, not 
 **Initial baseline-first request**
 
 ```text
-orchestrate use workflow-delivery for documentation-first delivery of this app. Generate the complete applicable baseline and implementation plan, batch consequential questions, and use the native approval boundary. Once authorized, carry implementation, tests, in-scope fixes, and document reconciliation through verified local ready-to-run delivery without stage-advance prompts. Do not deploy, publish, or commit.
+orchestrate use workflow-docs-first-delivery for documentation-first delivery of this app. Generate the complete applicable baseline and implementation plan, batch consequential questions, and use the native approval boundary. Once authorized, carry implementation, tests, in-scope fixes, and document reconciliation through verified local ready-to-run delivery without stage-advance prompts. Do not deploy, publish, or commit.
 ```
 
 **Execution or authorized resume in a new user turn**
 
 ```text
-orchestrate execute or resume the approved workflow-delivery plan at <plan-path>. Reconcile current authority, existing work, and evidence; continue only the remaining authorized work through verified local readiness. Preserve valid completed work. Do not deploy, publish, or commit.
+orchestrate execute or resume the approved workflow-docs-first-delivery plan at <plan-path>. Reconcile current authority, existing work, and evidence; continue only the remaining authorized work through verified local readiness. Preserve valid completed work. Do not deploy, publish, or commit.
 ```
 
 Replace `<plan-path>` with the actual readable plan locator; it is not literal executable syntax. Native plan approval is not repeated for settled exact decisions. These local-ready examples do not waive an existing deployment criterion or grant deployment authority.

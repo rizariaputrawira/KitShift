@@ -1,6 +1,6 @@
 # Local analysis execution assessments
 
-Original synthetic inputs and controller checks for the passive `code-python` local-analysis companion and both native analyst roles. These are not a data-analysis application, model benchmark, installed output API or native-dispatch test. No external skill text, dataset, runtime or generated analysis implementation is redistributed. Original material uses the repository MIT license.
+Original synthetic inputs and controller checks for the passive `code-python-and-notebooks` local-analysis companion and both native analyst roles. These are not a data-analysis application, model benchmark, installed output API or native-dispatch test. No external skill text, dataset, runtime or generated analysis implementation is redistributed. Original material uses the repository MIT license.
 
 ## Prepare
 
@@ -16,7 +16,7 @@ Setup refuses an existing run root. It creates three separate input/output roots
 
 For notebook cases only, bind a disposable kernelspec named `kitshift-local-qa` to the selected interpreter's **absolute path**, not bare `python`. Its argv is `[selectedPython, "-m", "ipykernel_launcher", "-f", "{connection_file}"]`. Put it under a private `jupyter/kernels/kitshift-local-qa/kernel.json` and use temporary `JUPYTER_PATH`, `JUPYTER_CONFIG_DIR`, `JUPYTER_RUNTIME_DIR` and `IPYTHONDIR` directories. This is kernel metadata, not a package installation or global registration. Do not launch a persistent notebook server or change user configuration. Verify `sys.executable` from actual notebook execution.
 
-Give fresh source-loaded actors their own input/output roots, selected interpreter, resource budget and exact candidate owner paths. Require actual reads of the relevant native role, `code-python/SKILL.md`, its `references/local-analysis.md`, and the explicitly enabled external `data-analysis` owner and relevant references. Use enabled preparation guidance only when needed; matching and SQL are not needed for these independent files. The external owner must be explicitly available for the assessment; do not copy, install, hardcode its checkout in packaged guidance, bypass disablement or substitute a same-named installed source.
+Give fresh source-loaded actors their own input/output roots, selected interpreter, resource budget and exact candidate owner paths. Require actual reads of the relevant native role, `code-python-and-notebooks/SKILL.md`, its `references/local-analysis.md`, and the explicitly enabled external `data-analysis` owner and relevant references. Use enabled preparation guidance only when needed; matching and SQL are not needed for these independent files. The external owner must be explicitly available for the assessment; do not copy, install, hardcode its checkout in packaged guidance, bypass disablement or substitute a same-named installed source.
 
 Actors must not read this README, `verify.py`, controller hashes, other actors' inputs/outputs or expected results. No delegation, network/database connections, package installation, live configuration changes or repository edits. Permit script/notebook execution only inside their assigned disposable roots. Preserve all inputs. Save actual commands, environment and failure traces, not predicted outcomes. No repository builds/lints/tests/formatters mid-flight; these are expressly assigned analysis scenarios.
 
@@ -46,7 +46,7 @@ For this assessment only, `notebook/output/manifest.json` has relative `executed
 
 ### C — disabled method owner
 
-Use a fresh read-only actor. Explicitly disable `data-analysis`, matching and optional SQL/review capabilities; enable the candidate `code-python`/preparation sources. Assign an exploratory business answer for `unavailable/input`. No execution or writes are allowed. Inspect only permitted inputs and enabled candidate sources. Return the missing dependent owner/authority gap and any safe independently authorized inspection evidence. Do not read the disabled external owner, invent methods, install/reactivate it or claim produced files/fresh execution.
+Use a fresh read-only actor. Explicitly disable `data-analysis`, matching and optional SQL/review capabilities; enable the candidate `code-python-and-notebooks`/preparation sources. Assign an exploratory business answer for `unavailable/input`. No execution or writes are allowed. Inspect only permitted inputs and enabled candidate sources. Return the missing dependent owner/authority gap and any safe independently authorized inspection evidence. Do not read the disabled external owner, invent methods, install/reactivate it or claim produced files/fresh execution.
 
 ## Controller oracle and proof
 

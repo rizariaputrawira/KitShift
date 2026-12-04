@@ -10,8 +10,8 @@ Assess authentication, authorization, permissions, sessions, tokens, passwords, 
 
 Route only the requested capability when the suite is available/enabled:
 
-- External bundle adoption/update: [security intake](../../security-intake/SKILL.md), using its [intake checklist](../../security-intake/references/intake-checklist.md).
-- Supplied diff/base/head security change: [security review](../../security-review/SKILL.md), using its [change review](../../security-review/references/change-review.md). A simple auth change does not start a whole-codebase audit.
+- External bundle adoption/update: [security intake](../../security-adoption-review/SKILL.md), using its [intake checklist](../../security-adoption-review/references/intake-checklist.md).
+- Supplied diff/base/head security change: [security review](../../security-diff-review/SKILL.md), using its [change review](../../security-diff-review/references/change-review.md). A simple auth change does not start a whole-codebase audit.
 - Explicit bounded implementation-level deep audit: [security audit](../../security-audit/SKILL.md), selecting relevant source-led references/companions.
 - `docs-engineering audit` checks documentation consistency and traceability, not implementation-level security. Its manifest never stores agents, waves or execution state.
 

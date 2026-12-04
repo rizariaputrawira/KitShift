@@ -10,7 +10,7 @@ All local paths in this table are relative to this skill directory. Each URL bin
 
 | Pinned source | Local files | Adopted mechanism | Removed/replaced incompatibilities | Notice |
 |---|---|---|---|---|
-| [open-gsd/gsd-core@69f890fc36e6cfc90f2b1fcebb502ef76bbe8aa8: `gsd-core/workflows/resume-project.md`](https://raw.githubusercontent.com/open-gsd/gsd-core/69f890fc36e6cfc90f2b1fcebb502ef76bbe8aa8/gsd-core/workflows/resume-project.md) | `SKILL.md` | Summarize snapshot current position, completed/partial work, pending blockers and decisions as distinct contextual facts; separate context acquisition from actual continuation. | Strictly read-only selected-snapshot reader: no cited-source checks, execution/delegation/state reconstruction/restart/deletion. A separate continuation request uses native workflow, with workflow-delivery resume only for selected or project-required documentation-first delivery. | `LICENSE.gsd` |
+| [open-gsd/gsd-core@69f890fc36e6cfc90f2b1fcebb502ef76bbe8aa8: `gsd-core/workflows/resume-project.md`](https://raw.githubusercontent.com/open-gsd/gsd-core/69f890fc36e6cfc90f2b1fcebb502ef76bbe8aa8/gsd-core/workflows/resume-project.md) | `SKILL.md` | Summarize snapshot current position, completed/partial work, pending blockers and decisions as distinct contextual facts; separate context acquisition from actual continuation. | Strictly read-only selected-snapshot reader: no cited-source checks, execution/delegation/state reconstruction/restart/deletion. A separate continuation request uses native workflow, with workflow-docs-first-delivery resume only for selected or project-required documentation-first delivery. | `LICENSE.gsd` |
 
 ## Exact license mapping
 

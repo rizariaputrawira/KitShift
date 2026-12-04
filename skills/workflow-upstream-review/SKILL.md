@@ -51,7 +51,7 @@ Assess significance independently: `critical` for evidenced severe security/data
 
 Recommend these owners without executing downstream work:
 
-- For external skills/plugins/MCP/executables/dependencies or material authority/network/process/filesystem changes, point to [security-intake](../security-intake/SKILL.md) with candidate revision and a supplied-source evidence packet. Preserve its no-fetch boundary, independent assessment and own verdicts. If material is unavailable, recommend separately authorized source-view preparation, not intake fetching or automatic approval.
+- For external skills/plugins/MCP/executables/dependencies or material authority/network/process/filesystem changes, point to [security-adoption-review](../security-adoption-review/SKILL.md) with candidate revision and a supplied-source evidence packet. Preserve its no-fetch boundary, independent assessment and own verdicts. If material is unavailable, recommend separately authorized source-view preparation, not intake fetching or automatic approval.
 - For useful upstream skill/agent guidance, point to [agent-guidance](../agent-guidance/SKILL.md) for bounded selective adaptation and attribution, not wholesale copying.
 - For integration/host behavior, name exact discovered config/extension/command/document owner paths. Only when OpenDesign is actually in scope and the skill is enabled, use [OpenDesign reference](../ui-design/reference/open-design.md). Only for a requested version-specific harness compatibility next task, use enabled [harness-compatibility](../docs-engineering/references/harness-compatibility.md). Generated integrations follow their actual maintained owner and preservation constraints; keep dormant integrations dormant and do not restore retired machinery.
 

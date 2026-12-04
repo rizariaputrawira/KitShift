@@ -12,8 +12,8 @@ These include MIT and Apache-2.0 components. Consult the corresponding
 SOURCES.md, LICENSE*, and NOTICE* files for source mappings and terms.
 
 Material whose ownership or licensing is unestablished is excluded from the
-new root MIT grant. This includes skills/ui-browser/, skills/workflow-upstream-review/,
-and Humanlayer-derived portions of skills/git-pr-work/. This exclusion does
+new root MIT grant. This includes skills/ui-browser-inspection/, skills/workflow-upstream-review/,
+and Humanlayer-derived portions of skills/git-prepare-pull-request/. This exclusion does
 not assert that permission is absent under other applicable terms.
 
 The root license does not resolve the recorded historical provenance gaps

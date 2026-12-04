@@ -17,7 +17,7 @@ Describe stakeholders, concerns, constraints, context, selected viewpoints/views
 Each view identifies scope, concern answered, precise inspected basis and unresolved edges. Filenames alone do not establish topology. Boundary/data/placement/participant changes are review triggers. Views may be sections of one architecture owner.
 
 ## Detailed technical design
-`technical-design` owns implementation-relevant choices. TSD/TDD/SDD and game technical design refer here; artifact TDD is not invocation of the `code-tdd` testing skill. Record requirement and architecture constraint, decision and alternative rationale where consequential, input/output/error invariants, dependencies and verification route. Native schemas/code can own low-level facts; prose adds rationale rather than copying them.
+`technical-design` owns implementation-relevant choices. TSD/TDD/SDD and game technical design refer here; artifact TDD is not invocation of the `code-test-first-development` testing skill. Record requirement and architecture constraint, decision and alternative rationale where consequential, input/output/error invariants, dependencies and verification route. Native schemas/code can own low-level facts; prose adds rationale rather than copying them.
 
 | Section concept | Required design information and check |
 |---|---|

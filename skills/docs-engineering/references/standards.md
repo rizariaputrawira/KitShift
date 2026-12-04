@@ -58,7 +58,7 @@ Disposition each assessed item as `met`, `not met`, `unverified`, or `not applic
 Report conformance only for an explicitly scoped assessment with complete applicable coverage, every applicable provision `met` and current supporting evidence. Otherwise state what was assessed and what prevents the claim. Document approval, source checks or a complete set do not prove implemented process/product conformance or certification.
 
 
-The before-code documentation order is local delivery policy owned by [workflow delivery](../../workflow-delivery/references/documentation-baseline.md), not ISO-mandated waterfall or proof of conformity. Public metadata/abstracts support this guidance map, not clause-level assessment:
+The before-code documentation order is local delivery policy owned by [workflow delivery](../../workflow-docs-first-delivery/references/documentation-baseline.md), not ISO-mandated waterfall or proof of conformity. Public metadata/abstracts support this guidance map, not clause-level assessment:
 
 | Guidance source | Application information |
 |---|---|

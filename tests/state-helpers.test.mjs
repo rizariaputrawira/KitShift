@@ -6,8 +6,8 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { spawnSync } from 'node:child_process';
 
-const todoScript = fileURLToPath(new URL('../skills/workflow-todo/scripts/todo.mjs', import.meta.url));
-const notebookScript = fileURLToPath(new URL('../skills/code-python/scripts/notebook.mjs', import.meta.url));
+const todoScript = fileURLToPath(new URL('../skills/workflow-task-tracking/scripts/todo.mjs', import.meta.url));
+const notebookScript = fileURLToPath(new URL('../skills/code-python-and-notebooks/scripts/notebook.mjs', import.meta.url));
 
 async function fixture(t) {
   const root = await mkdtemp(join(tmpdir(), 'kitshift-state-test-'));

@@ -27,7 +27,7 @@ Define the user-relevant slow operation/workload and available baseline. Use act
 
 ## Root correction and evidence
 
-Once the causal explanation is supported, change the root source/invariant within the user's requested scope and applicable host constraints. Inspect affected callers so the correction is not a one-path workaround. Preserve unrelated user changes. Add meaningful regression coverage at the seam that exercises the real pattern; ordinary regression work does not automatically invoke TDD. If test-first is requested, load the [code-tdd skill](../code-tdd/SKILL.md).
+Once the causal explanation is supported, change the root source/invariant within the user's requested scope and applicable host constraints. Inspect affected callers so the correction is not a one-path workaround. Preserve unrelated user changes. Add meaningful regression coverage at the seam that exercises the real pattern; ordinary regression work does not automatically invoke TDD. If test-first is requested, load the [code-test-first-development skill](../code-test-first-development/SKILL.md).
 
 If you deliberately force a test red by mutating code or a fixture, compare it with a pristine copy and verify the intended mutation landed before treating the failure as evidence.
 
