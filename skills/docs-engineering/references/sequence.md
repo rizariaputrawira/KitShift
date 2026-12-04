@@ -32,7 +32,7 @@ For implementation planning, choose a real production-quality end-to-end tracer 
 
 For gated delivery, first prepare/review required whole-boundary information through the delivery-owned baseline, then implement its authorized tracer. A slice cannot evade required architecture/design/test intent. `status`, `next` and `sequence` distinguish due pre-code gaps from later runtime evidence.
 
-## Eight native actions
+## Native actions
 Use an ordinary request naming `docs-engineering <action>` to select an action; slash-skill syntax is optional only when the selected host supports it. Plan Mode stays read-only and returns proposed writes through the host's native approval process.
 
 For each action's procedure, permission boundary and observable completion, read [Native arguments](../SKILL.md#native-arguments); this reference owns information order and prerequisites, not a second action contract.

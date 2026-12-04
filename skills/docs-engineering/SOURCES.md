@@ -8,6 +8,8 @@ The adopted entrypoint removes staging-only and preserve-incumbents restrictions
 
 The documentation-first update links the original project-delivery baseline owner from selection, sequence, context and audit rather than duplicating its gate. Authorized setup/create prepares necessary intended information; maintain reconciles every affected owner against sources and observed evidence. Operations/user guidance separates pre-code plans from later actual outcomes. The standards map is original public-metadata/abstract-based guidance with explicit access limits and the 15289:2019-to-12207:2017/15288:2015 edition boundary, not ISO conformity. Catalog bytes/IDs/schema, manifest v1, trace fields/relations, four profiles and all seven templates remain unchanged.
 
+The parallel authoring action and its reference are independently authored guidance for the applicable SDLC set, an opt-in autonomous or owner-reviewed save, coordinated revision and evidence-backed standards assessment. They reuse existing location, interview, traceability and standards owners; they do not add a runtime mechanism, adoption, normative ISO text or behavioral verification. Source pins and notices remain unchanged.
+
 The compatibility reference was rewritten on 2026-10-20 as an on-demand native
 OMP assessment procedure. It separates source/config inspection, passive loading
 and authorized behavior checks without a custom checker, machine record,

@@ -76,7 +76,8 @@ flowchart TD
     P0 -. "Terms or relationships conflict" .-> P5["docs-domain-modeling"]
     P0 -. "An external fact is missing" .-> P6["workflow-research"]
     P0 -. "Ask for questions to send to someone else" .-> P7["workflow-questionnaire"]
-    P0 -. "Need authoritative documentation context" .-> P9["docs-engineering"]
+    P0 -. "Need authoritative documentation context" .-> P9["docs-engineering: read-only"]
+    P0 -. "Parallel document authoring requested" .-> P14["docs-engineering author"]
     P0 -. "Convention setup needed and requested" .-> P12["workflow-project-setup"]
     P0 -. "Consequential multi-slice plan to review" .-> P13["docs-plan-review"]
 ```
@@ -98,6 +99,8 @@ flowchart TD
 | [docs-plan-review](skills/docs-plan-review/SKILL.md) | M | “Review this multi-slice plan for acceptance coverage, integration seams, and missing prerequisites.” | Read-only coverage findings and gaps. Review does not implement or approve the plan. |
 
 **Choose the distinction:** an interview resolves intent; research resolves external facts; a questionnaire collects another person's knowledge; a specification synthesizes settled context; ticket planning slices executable work; wayfinding maps unresolved decisions.
+
+For [parallel authoring](skills/docs-engineering/SKILL.md#author-scope), ask: “Use `docs-engineering author` to draft the applicable booking documents in parallel, reconcile shared decisions, and save the set. I delegate in-scope decisions; ask only for decisions or signoffs I must make. Assess the selected ISO requirements against available evidence.”
 
 ## 2. Design and build
 

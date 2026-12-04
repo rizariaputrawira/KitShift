@@ -47,6 +47,17 @@ Android/Google published terms and Apple copyright/terms remain authoritative; t
 ## Standards mapping record
 For each actual applicability claim record source/exact edition or release, rationale, information owner, actual required review/approval/evidence, implementation status and review trigger in the owning project artifact. Provision identifiers are used only from legitimately available source text. Map observed implementation/verification separately from document approval. Missing obligations/interpretation/access blocks the affected assurance claim; safe independent work continues. Catalog related-standards references alone never make a standard applicable.
 
+### Evidence-backed conformance assessment
+
+Identify the exact standard, edition and amendments or contractually adopted version, scoped processes/product and basis for applicability. If no target is named, propose ISO/IEC/IEEE 12207 and 15289 as lifecycle/information candidates using the maintained guidance above; add requirements, architecture, quality, testing or security standards only when relevant. Confirm materially ambiguous or binding scope with the owner and validate currency against official metadata when permitted. Until applicability is confirmed, candidates remain advisory; report the assessment boundary. Do not substitute a newer edition for an adopted version or assert a normative 15289:2019-to-12207:2026 crosswalk.
+
+Use only legitimately accessible normative text for provision identifiers and assessment; do not copy clauses, obtain unauthorized access or treat a catalog reference or public abstract as an obligation or compliant result. In the existing requirements, obligation or index owner record: `Standard + edition / provision | Applicability and rationale | Owner/anchor | Required evidence + observed basis | Disposition/gap + review trigger`. Use existing manifest `standards` only for actual identifiers where used; dispositions belong to the review record, not manifest or trace schema fields.
+
+Disposition each assessed item as `met`, `not met`, `unverified`, or `not applicable` with rationale. Missing text makes the affected standard or provision `unverified` at the level actually known, without invented provision rows. Missing evidence makes a requirement `unverified`; demonstrated deviation is `not met`. Missing interpretation of a binding obligation blocks its dependent commitment, not independent drafting.
+
+Report conformance only for an explicitly scoped assessment with complete applicable coverage, every applicable provision `met` and current supporting evidence. Otherwise state what was assessed and what prevents the claim. Document approval, source checks or a complete set do not prove implemented process/product conformance or certification.
+
+
 The before-code documentation order is local delivery policy owned by [workflow delivery](../../workflow-delivery/references/documentation-baseline.md), not ISO-mandated waterfall or proof of conformity. Public metadata/abstracts support this guidance map, not clause-level assessment:
 
 | Guidance source | Application information |

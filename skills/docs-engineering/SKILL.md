@@ -1,6 +1,6 @@
 ---
 name: docs-engineering
-description: "[Open GSD] Govern engineering documentation, resolve authoritative task context, or conduct evidence-led engineering-document audits."
+description: "[Open GSD] Govern engineering documentation, co-author applicable SDLC documents in parallel, resolve authoritative task context, or conduct evidence-led engineering-document audits."
 ---
 
 # Engineering Docs
@@ -11,7 +11,7 @@ Govern necessary engineering information, not a mandatory pile of files. This cu
 
 1. Identify the requested action, scope, repository conventions and actual evidence. With no precise action or named task, default to read-only `status` orientation: documentation home, manifest/adoption state, existing owners, attention now, later, relevant omissions and one exact next path with its reason. A named context task follows `context`; ask only when the requested outcome is materially ambiguous.
    Context-only requests remain read-only. Only explicitly selected or project-required documentation-first delivery follows the enabled, available delivery owner's [baseline](../workflow-delivery/references/documentation-baseline.md), preparing necessary information under current permission before app code. A new app, substantial feature or documentation lookup alone does not activate it. Do not silently turn context retrieval into setup or delivery.
-2. Preserve native Plan Mode and existing approval boundaries. `setup`, `create` and `maintain` change documents only when the task authorizes those changes; Plan Mode returns proposed changes through the native plan, not project-file writes.
+2. Preserve native Plan Mode and existing approval boundaries. `setup`, `author`, `create` and `maintain` change documents only when the task authorizes those changes; Plan Mode returns proposed changes through the native plan, not project-file writes.
 3. Discover manifests/docs through instructions and indexes. Inspect [manifest](references/manifest.md) and [locations](references/locations.md): explicit authorized `setup` adopts canonical locations; opening a project, context lookup or finding a legacy manifest does not. After adoption use the catalog resolver and canonical machine index/human navigator. Multiple authorities, invalid/unsupported YAML or inaccessible sources block dependent mutation, not safe read-only reconnaissance.
 4. Classify independent types, platforms, capabilities, risk and actual obligations with [profiles](references/profiles.md). Unknown remains unknown; lean never waives material security.
 5. Select needed information → existing owner → extend owner → recognized concept → distinct audience/ownership/lifecycle → new file only if still necessary. Record relevant selections and omissions with reasons. Search only relevant IDs/aliases in [catalog](references/catalog.yaml); use each entry's section-specific reference. Do not load the whole catalog or create every family.
@@ -36,6 +36,9 @@ Respect the selected delivery baseline: useful authorized document work can reso
 
 ### sequence
 Read-only dependency-aware lifecycle view of selected information using [sequence](references/sequence.md). Phases are information, not universal numbered gates; selected documentation-first delivery still requires its reviewed pre-code baseline. Security begins with classification/requirements. Label provisional drafts, due pre-code gaps, later evidence and approval blockers. Done: scoped acyclic view with real prerequisites and parallel document opportunities.
+
+### author [scope]
+Expressly select [parallel SDLC authoring](references/parallel-authoring.md) to draft and reconcile the applicable document set. An opt-in full autonomous run uses this same action when decisions and saving are delegated; owner-reviewed proposals remain available. This action changes documents only within requested scope and current write permission; it does not change the behavior of read-only actions or unrelated brainstorming.
 
 ### create <document>
 Resolve a known canonical ID/name/alias in the catalog, then inspect the existing owner. `requirements` resolves to `srs`; artifact alias `TDD` resolves to `technical-design`, never invokes the `code-tdd` testing skill. Unknown aliases produce an actionable error with relevant supported concepts, not a guessed new kind. Extend a sufficient source/anchor before creating a file. If coverage already exists or a separate owner is unjustified, explain and do not generate paper. Use the linked checklist and only a relevant [template](templates/artifact.md); native contracts/generators remain native and require substantive inputs/authorization. Record unknowns as draft/incomplete/blocked. Done: authorized necessary information at one canonical owner, manifest/trace impact reconciled, no fictitious project facts.
