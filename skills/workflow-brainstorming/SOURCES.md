@@ -17,4 +17,6 @@ Source repository: [mattpocock/skills](https://github.com/mattpocock/skills), re
 
 The interview skills were merged into the incumbent brainstorming owner; no compatibility aliases remain. Brainstorming retains its existing Superpowers attribution and `LICENSE.superpowers`; the pinned Matt source and notice remain separate. Existing path-specific native authority and proportionate spike/bounded/architectural choices remain. New spec, ticket-planning, wayfinder and setup owners each carry their own exact source mappings and notice. Upstream scripts/templates/`agents/openai.yaml` are not distributed.
 
-The design-and-review composition is original local guidance inspired by the context split in [Elephant-Goldfish architecture](https://github.com/google/elephant-goldfish-model/blob/main/docs/designs/architecture.md). It does not copy its procedures, personas or templates, or adopt its plugin, review stages, layout or persistence requirement. Existing Matt and Superpowers pins and notices are unchanged.
+## Research-only reference
+
+- [Elephant-Goldfish architecture](https://github.com/google/elephant-goldfish-model/blob/main/docs/designs/architecture.md) — related reading on separating author and reviewer context. KitShift does not bundle its plugin or reuse its procedures, personas, or templates.
