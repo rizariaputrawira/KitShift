@@ -14,6 +14,8 @@ source. Local capability names do not change upstream ownership.
 |---|---|---|---|
 | [skills/write-swift/SKILL.md](https://github.com/emilkowalski/skills/blob/e8a175de22ae1e49370fc144c1f3bb9aeedf988d/skills/write-swift/SKILL.md) | `SKILL.md` | MODIFIED/ADAPTED | Public capability metadata/routing and modification attribution; direct task handling; project-dependent toolchain/build-setting guidance; corrected async-isolation, callback and discarding-task-group guidance; unsupported performance magnitude removed. Native request/permission boundaries preserved. |
 
+Current distributed mapping: `SKILL.md` retains task/toolchain guidance and defaults; technical sections are in `references/language-and-api.md`, `references/concurrency-and-migration.md`, `references/testing-and-diagnostics.md`, and `references/quick-reference.md`.
+
 Baseline comparison: omp-docflow commit
 `e850b6a07a55bc893d97c786928c45906952bbe7`. Modified-file diffs and matching
 expression establish the adaptation boundary where stated, not an import date.

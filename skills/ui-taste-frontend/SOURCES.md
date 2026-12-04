@@ -13,6 +13,8 @@ The earlier review compared only the shorter source below and incorrectly left t
 
 The distributed skill preserves the current installed adaptation, not the historical source's rigid defaults or a newer upstream runtime. Local changes are recorded below. No upstream scripts, block library, service, dependency, model routing, or permission policy is adopted by this package.
 
+Current distributed mapping: `SKILL.md` retains scope, brief inference and final verification; technical material is in `references/design-direction.md`, `references/frontend-craft.md`, `references/pattern-vocabulary.md`, `references/redesign.md`, `references/design-system-lookup.md`, and `references/web-material-approximation.md`.
+
 ## Retained shorter-source comparison
 
 The shorter [tasteskill/tasteskill source at `37c8c376b92ebc02456f7c70776b514fddda88e1`](https://github.com/tasteskill/tasteskill/blob/37c8c376b92ebc02456f7c70776b514fddda88e1/skills/taste-skill/SKILL.md) shares the capability name, three-dial vocabulary, architecture guidance, design heuristics, and named patterns, but is not the source of the complete expanded baseline. Its same-revision [MIT notice](https://github.com/tasteskill/tasteskill/blob/37c8c376b92ebc02456f7c70776b514fddda88e1/LICENSE), Copyright (c) 2026 jeettrench, remains unmodified in [LICENSE.taste](LICENSE.taste). Retaining both notices does not establish a historical ownership transfer or imply that either repository owns all independently added material.

@@ -1,6 +1,6 @@
 # KitShift Skill Use Cases
 
-A practical guide to all **59 skills**: when to choose one, what to ask, and what result to expect. This is a full-coverage example, **not a command to run every skill**.
+A practical guide to all **57 skills**: when to choose one, what to ask, and what result to expect. This is a full-coverage example, **not a command to run every skill**.
 
 ## How to use this guide
 
@@ -8,11 +8,13 @@ A practical guide to all **59 skills**: when to choose one, what to ask, and wha
 - **M — model-invokable:** the assistant may select it when relevant and supported by the host; you can also request it explicitly. Its action-specific scope still applies. For example, a model-invokable security audit still needs an explicit, bounded audit request.
 - The prompt column gives example arguments for that row's skill. You can also say “Use `<skill-name>` to …” in ordinary language.
 
+For the primary consequential-design loop, see [Design and review](AGENT-WORKFLOW.md#design-and-review); this catalog remains an on-demand reference, not a sequence.
+
 Ordinary-language requests work without a particular slash-command interface:
 
 ```text
 Use workflow-brainstorming to grill me about the booking cancellation rules.
-Use code-implementation to implement the approved availability slice; do not commit or publish.
+Implement the approved availability slice; do not commit or publish.
 ```
 
 Examples describe **intended results, not checks already performed**. A skill does not create missing tools, grant permissions, or guarantee model compliance. Read-only requests remain read-only. Image generation, installation, tracker publication, commits, pushes, and deployment need their own applicable authority.
@@ -61,6 +63,8 @@ For a small, clear bug, skip the large-project planning and design branches. For
 
 **Situation:** “Members need reservations, but we disagree about holds, cancellations, and staff overrides.” Choose the branch that resolves the actual uncertainty; setup and documentation adoption are not prerequisites for every task.
 
+Plain queries can also ask “Which available skill fits an uncertain booking policy?” or “Re-explain your previous point about a hold versus a confirmed reservation.” A recommendation does not dispatch work; clarification does not change the task.
+
 Use brainstorming for unresolved intent, direct specification synthesis for settled context, wayfinding only when consequential decisions still obstruct the route, and ticket breakdown only when requested for settled scope. Setup applies only when needed and requested; none is a universal predecessor.
 
 ```mermaid
@@ -70,9 +74,7 @@ flowchart TD
     P0 -->|"Settled context; spec requested"| P8["docs-specification"]
     P0 -->|"Large uncertain effort; decision map requested"| P10["workflow-wayfinder"]
     P0 -->|"Approved scope; ticket breakdown requested"| P11["workflow-ticket-planning"]
-    P0 -. "Ask which skill fits" .-> P2["workflow-skill-selection"]
     P0 -. "Ask to learn a concept" .-> P3["workflow-teaching"]
-    P0 -. "Ask to re-explain a prior point" .-> P4["writing-explanation"]
     P0 -. "Terms or relationships conflict" .-> P5["docs-domain-modeling"]
     P0 -. "An external fact is missing" .-> P6["workflow-research"]
     P0 -. "Ask for questions to send to someone else" .-> P7["workflow-questionnaire"]
@@ -84,9 +86,7 @@ flowchart TD
 
 | Skill | Mode | Example prompt | Useful result and boundary |
 |---|---|---|---|
-| [workflow-skill-selection](skills/workflow-skill-selection/SKILL.md) | U | “Which available skill fits an uncertain booking policy?” | A recommendation with reasons and alternatives; it does not dispatch the selected workflow. |
 | [workflow-teaching](skills/workflow-teaching/SKILL.md) | U | “Teach me transaction isolation using reservation conflicts; keep this lesson in chat.” | A bounded explanation and practice. Persistent learning records require an authorized teaching workspace. |
-| [writing-explanation](skills/writing-explanation/SKILL.md) | U | “Re-explain your previous point about a hold versus a confirmed reservation.” | A clearer explanation of that point, not a new policy decision or implementation. |
 | [workflow-questionnaire](skills/workflow-questionnaire/SKILL.md) | U | “Draft questions for the workshop manager about cancellation fees; don't send them.” | A recipient-answerable questionnaire; it does not invent the manager's answers or contact them. |
 | [workflow-research](skills/workflow-research/SKILL.md) | M | “Research booking-time-zone handling using primary sources; return cited findings here.” | Findings with version applicability and unknowns, not unsupported recommendations or automatic file writes. |
 | [workflow-brainstorming](skills/workflow-brainstorming/SKILL.md) | M | “Grill me about simultaneous reservations, cancellations, and staff overrides.” | Decisions and unresolved trade-offs. This is our merged Matt `grill-me`/`grilling` capability; it skips settled questions. |
@@ -96,7 +96,7 @@ flowchart TD
 | [docs-specification](skills/docs-specification/SKILL.md) | U | “Synthesize our settled booking discussion into a spec; draft it here without publishing.” | Observable acceptance, errors, exclusions, and evidence needs—not another interview or implementation approval. |
 | [workflow-wayfinder](skills/workflow-wayfinder/SKILL.md) | U | “Map unresolved decisions for multi-workshop booking; propose the map without tracker writes.” | A destination, sharp questions, unresolved fog, and a decision frontier; not premature implementation tickets. |
 | [workflow-ticket-planning](skills/workflow-ticket-planning/SKILL.md) | U | “Split the settled booking spec into complete end-to-end tickets with genuine blockers; draft only.” | An acyclic dependency graph with criterion coverage; no automatic ticket publication. |
-| [docs-plan-review](skills/docs-plan-review/SKILL.md) | M | “Review this multi-slice plan for acceptance coverage, integration seams, and missing prerequisites.” | Read-only coverage findings and gaps. Review does not implement or approve the plan. |
+| [docs-plan-review](skills/docs-plan-review/SKILL.md) | M | “Review this design independently” or “Review this multi-slice plan for acceptance coverage, integration seams, and missing prerequisites.” | Read-only design or plan findings and gaps. Review does not implement or approve. |
 
 **Choose the distinction:** an interview resolves intent; research resolves external facts; a questionnaire collects another person's knowledge; a specification synthesizes settled context; ticket planning slices executable work; wayfinding maps unresolved decisions.
 
@@ -106,7 +106,7 @@ For [parallel authoring](skills/docs-engineering/SKILL.md#author-scope), ask: �
 
 **Situation:** the approved slice is “show availability and reject conflicting reservations.” Ordinary implementation stays lightweight. Documentation-first delivery is a separate opt-in or established project requirement, not a reward for having a large spec.
 
-A plain authorized change proceeds directly with native work and observed checks. Use `code-implementation` only when explicitly selected. Documentation-first delivery applies only when selected or project-required and has its own implementation stage.
+A plain authorized change proceeds directly with native work and observed checks. For an explicitly requested settled spec with dependency-linked work items, see [whole-spec implementation](skills/workflow-delivery/references/implementation-brief.md#whole-spec-implementation). Documentation-first delivery applies only when selected or project-required and has its own implementation stage.
 
 ```mermaid
 flowchart TD
@@ -114,9 +114,8 @@ flowchart TD
     B0 -->|"Documentation-first selected or project-required"| B2["workflow-delivery"]
     B2 -->|"Whole-boundary readiness and current authority"| B13["Implement within workflow-delivery"]
     B13 --> B14["Observed proof and as-built reconciliation"]
-    B0 -->|"Otherwise"| B11{"Was code-implementation expressly selected?"}
-    B11 -->|"No"| B12["Direct native implementation"]
-    B11 -->|"Yes"| B1["code-implementation"]
+    B0 -->|"Otherwise"| B12["Direct native implementation"]
+    B12 -. "Settled spec with dependent work items" .-> B1["Whole-spec implementation"]
     B12 --> B8["Exercise the changed path; report observed evidence and limits"]
     B1 --> B8
     B0 -. "Module or interface design needed" .-> B3["code-architecture"]
@@ -132,7 +131,6 @@ flowchart TD
 |---|---|---|---|
 | [code-architecture](skills/code-architecture/SKILL.md) | M | “Compare interfaces for availability checks so booking rules do not leak across callers; propose only.” | A justified module boundary, alternatives, test surface, and migration risks—not speculative abstractions. |
 | [code-prototyping](skills/code-prototyping/SKILL.md) | M | “Build a disposable, in-memory model to test whether expiring holds can oversubscribe a tool.” | A hypothesis, runnable experiment, and observed limits. It is not production code or a real database integration. |
-| [code-implementation](skills/code-implementation/SKILL.md) | U | “Implement the approved availability slice and exercise the changed path; no commits or remote actions.” | A complete bounded change with evidence. Whole-spec requests use genuine dependency frontiers, not a forced subagent topology. |
 | [code-tdd](skills/code-tdd/SKILL.md) | M | “Use test-first development for simultaneous booking conflicts at the existing service seam.” | A meaningful failing test, minimal correction, and refactor cycle—not tests of incidental internal calls. |
 | [code-simplicity](skills/code-simplicity/SKILL.md) | M | “Review this booking diff for unnecessary abstractions; recommendations only.” | Consequence-backed simplifications without dropping acceptance or safety checks. One-shot review does not activate an ongoing mode. |
 | [code-debugging](skills/code-debugging/SKILL.md) | M | “The reported conflict bug is established; investigate its cause and fix the authorized path.” | Discriminating evidence, causal correction, and remediation proof—not another run merely to confirm the report. |

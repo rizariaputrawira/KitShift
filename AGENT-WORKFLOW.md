@@ -2,6 +2,18 @@
 
 [README](README.md) · [Skill use-case guide](SKILL-USAGE.md)
 
+## Design and review
+
+Explore with context → draft the design → one fresh review → you decide what to build. The [author branch](skills/workflow-brainstorming/SKILL.md#design-and-review) composes with the [fresh review branch](skills/docs-plan-review/SKILL.md#fresh-design-review); a design or review request does not authorize implementation.
+
+For example:
+
+> Design idempotent webhook delivery and get a fresh review before we build.
+>
+> Review this design independently. Don’t implement it.
+
+There is no obligatory spec for a small fix and no second approval after native approval.
+
 ## What KitShift supplies
 
 KitShift supplies passive skills, working preferences, harness settings and MCP definitions, with implemented omp and agy integrations; each host supplies its own runtime. [How installation works](README.md#how-it-works) explains the explicit copy/update operation: using agents is separate from installation, and editing a checkout does not synchronize an installed setup. The [omp](harnesses/omp/COMPATIBILITY.md) and [agy](harnesses/agy/COMPATIBILITY.md) compatibility records describe scoped integration evidence, not guarantees for your current runtime. This guide explains existing contracts; it is not another agent policy or runtime registry.
@@ -12,7 +24,7 @@ These paths describe existing contracts, not a mandatory pipeline.
 
 | When | Route | Finish |
 |---|---|---|
-| Ordinary change | Work directly within authorization; map genuine prerequisites for multi-part work. Use [code-implementation](skills/code-implementation/SKILL.md#ordinary-change) only when expressly selected. | Exercise the changed consumer and report observed evidence and limits. |
+| Ordinary change | Work directly within authorization; map genuine prerequisites for multi-part work. | Exercise the changed consumer and report observed evidence and limits. |
 | Explicitly coordinated work | Use current native capabilities. If the `workflow-delivery` owner is enabled and available, use its [Coordinated work](skills/workflow-delivery/references/implementation-brief.md#coordinated-work) reference. Otherwise, [use supported native coordination directly](guidance/APPEND_SYSTEM.md#reasoning-and-execution-strategy) and report that the KitShift-specific contract is unavailable. Execute directly if delegation is unsupported or not useful. Coordination alone does not select a documentation-first baseline. | Integrated proof or a named affected blocker. |
 | Explicit or project-required documentation-first delivery | Use [workflow-delivery](skills/workflow-delivery/SKILL.md) for whole-boundary readiness, authorized execution, proof and reconciliation. For the chosen autonomous branch, see [autonomous delivery](skills/workflow-delivery/references/autonomous-delivery.md); on omp, see its [native orchestration path](harnesses/omp/MAGIC-KEYWORDS.md#documentation-first-delivery-with-native-orchestration). | Observed proof and reconciliation, or a named blocker. |
 | Parallel SDLC authoring (opt-in) | Use [docs-engineering author](skills/docs-engineering/SKILL.md#author-scope) to draft the applicable documents together. | Save the consistent set when delegated or after owner review. |
@@ -28,6 +40,8 @@ Local evidence review is agent work unless a human signoff is actually required.
 
 Coordination and documentation-first delivery compose only when both apply. A new app, size, handoff or native shortcut alone does not select a baseline.
 
+For an explicitly requested settled spec with dependency-linked work items, use [whole-spec implementation](skills/workflow-delivery/references/implementation-brief.md#whole-spec-implementation) when its owner is enabled; this does not select documentation-first delivery.
+
 ## Responsibility to native identity
 
 An assignment defines the current outcome and discretion; an enabled skill provides a reusable procedure; a native capability or model selector is neither an assignment nor a guarantee of behavior. Main retains authorization, integration and final evidence acceptance. The [responsibility and return contract](skills/workflow-delivery/references/implementation-brief.md#responsibility-and-return) owns role and return details.
@@ -40,7 +54,7 @@ This is the intended adapter map, not observed dispatch or a model capability gu
 | Locate local code | Bundled `scout`; retained `kitshift-investigator` for source/root-cause tracing | `kitshift-investigator` |
 | External research | `kitshift-researcher` | `kitshift-researcher` |
 | Pre-plan gap consultation | `kitshift-plan-consultant` | Advisory `kitshift-architect` |
-| Concrete-plan review | `kitshift-plan-reviewer` | `kitshift-plan-reviewer` |
+| Design or plan review | `kitshift-plan-reviewer` | `kitshift-plan-reviewer` |
 | Source code review | `kitshift-reviewer`; bundled reviewers remain untouched | `kitshift-reviewer` |
 | Authorized scenario execution | `kitshift-qa` only outside modes reserving checks to main; otherwise main | `kitshift-qa` |
 | Local tabular preparation, matching and authorized exploration | `kitshift-data-analyst` (analysis requires an enabled method owner) | `kitshift-data-analyst` (analysis requires an enabled method owner) |

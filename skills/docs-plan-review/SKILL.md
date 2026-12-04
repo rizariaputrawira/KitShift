@@ -1,9 +1,11 @@
 ---
 name: docs-plan-review
-description: "[Open GSD] Review consequential multi-slice plans for read-only coverage and integration before proposal or reapproval; trivial edits bypass it."
+description: "[Open GSD] Review consequential multi-slice plans for read-only coverage and integration before proposal or reapproval; trivial edits bypass it. Also use for explicitly requested fresh design review."
 ---
 
 # Plan Review
+
+## Plan review
 
 Input: an accessible proposed/approved plan and relevant canonical requirement/design/decision sources. This procedure reviews the plan's ability to deliver; it does not implement, run verification, write or approve a plan. Review grants no execution authority; follow the current request and native approval boundaries.
 
@@ -18,5 +20,21 @@ For an adopted project resolve relevant IDs/owners through `docs/docs-engineerin
 The current assistant may delegate useful bounded source inspection through available native task interfaces when permitted by the current task and delegation rules. Load this procedure and bind the assignment to its read-only contract. The parent retains integration ownership; no fixed model, worker, consultation service or independent-review gate is required by this skill. Resolve discoverable facts before raising an unresolved consequential decision through the current native question/approval interface.
 
 When Plan Mode or child-tool restrictions affect the review, establish the actual available interfaces and limits from current schemas/help or version-specific source. Do not assume a fixed excluded-tool list or shared-file behavior. A draft is not approval or an automatic execution handoff. Runtime tool restrictions and read-only instructions do not establish OS isolation. No additional approval interaction, model category, routing registry, fixed review-loop cap or new tracking state is introduced.
+
+## Fresh design review
+
+Use this branch for one design and one fresh reviewer, including a direct request to independently review an existing design. A design-only artifact does not need a file-by-file implementation plan.
+
+**Controller:** Use the current native fresh, non-forked delegation interface and the registered `kitshift-plan-reviewer` only when the active host exposes them and permits this task. Check the actual host schema: `task` on omp; `invoke_subagent` on agy when available. Assign exactly one read-only reviewer the exact current design locator or bounded verbatim draft, scoped original requirements and binding project rules, permitted source locators/roots, and the reviewer result request below. Do not include earlier conversation, hidden rationale, credentials, an author verdict, or unrelated workspace/session state. Necessary context missing from the draft is a finding or an explicitly sourced input, not a conversation dump.
+
+**Reviewer:** Read the designated design and supplied source boundary and compare actual behavior and constraints with claimed requirements. Identify consequential unstated assumptions, contradictory contracts, missing error, authority or migration behavior, and unprovable acceptance, not style preferences. Return:
+
+- `Status: findings | no material findings | incomplete` (select one).
+- Concrete findings, each with location, consequence and needed change or evidence.
+- `Inspected / unavailable` sources.
+
+A missing draft, binding source or unreadable permitted path yields `incomplete` with the exact gap. Do not speculate, invent requirements, implement, edit, execute, use the network, delegate or approve.
+
+**Unavailable fresh path:** If the named role, fresh non-forked mode, permitted read access or enabled review guidance is unavailable, return `Fresh review not performed: <specific reason>`. Do not substitute another reviewer or label direct inspection independent. If a reviewer ran but a material source was missing, display `Fresh review incomplete: <specific gap>`. Fresh conversation context does not establish exclusion of host instructions, filesystem isolation or enforced tool permissions.
 
 Provenance and notice: [SOURCES.md](SOURCES.md).

@@ -1,6 +1,6 @@
 # Implementation brief
 
-Load when coordination is explicitly requested, when delegating an authorized slice through available host task interfaces or an optional supported execution mode, or when passing prerequisites between dependency-linked slices. Use actual available role/tool schemas; Markdown creates no role, model binding, permission or sandbox. Delegation is optional and governed by current host rules. The integration owner retains integration ownership, authorization decisions and final evidence acceptance. Mode transitions preserve those boundaries and do not create authority. Reusing this brief for ordinary dependency-linked work does not select documentation-first delivery.
+Load when coordination is explicitly requested, when explicitly asked to implement a settled spec spanning dependency-linked work items, when delegating an authorized slice through available host task interfaces or an optional supported execution mode, or when passing prerequisites between dependency-linked slices. Use actual available role/tool schemas; Markdown creates no role, model binding, permission or sandbox. Delegation is optional and governed by current host rules. The integration owner retains integration ownership, authorization decisions and final evidence acceptance. Mode transitions preserve those boundaries and do not create authority. Reusing this brief for ordinary dependency-linked work does not select documentation-first delivery.
 
 ## Coordinated work
 
@@ -9,6 +9,16 @@ Load when coordination is explicitly requested, when delegating an authorized sl
 3. **Close against proof:** Main inspects criterion-level evidence using the [verification result contract](verification.md#result-contract), repairs actionable evidence gaps or reports the blocked criterion, and adjudicates review feedback when present using [review feedback](review-feedback.md). Continue until complete proof, a precise blocker or an explicit pause; report evidence and limits.
 
 This adds no authority, documentation-first baseline, mandatory worker or reviewer, approval gate or continuation engine; stricter active native rules prevail.
+
+## Whole-spec implementation
+
+Use only when explicitly asked to implement a settled spec spanning dependency-linked work items. This does not invoke the documentation-first gate.
+
+1. Read the complete spec and relevant work items; identify acceptance criteria, exclusions, dependencies, integration owner/branch, and required proof. Ask only about material gaps not resolvable from available sources.
+2. Build a dependency graph and identify ready, blocked, and cyclic/missing-dependency items. Resolve inconsistent or cyclic requirements before implementation; report the exact blocker rather than silently omitting scope.
+3. Work the ready frontier in dependency order. Delegation through available host interfaces is optional when independent bounded work benefits; give each worker acceptance criteria, exclusions, and source pointers. When dispatching dependency-linked slices or passing prerequisites between slices, apply [Dependency handoffs](#dependency-handoffs), including when one agent performs every slice. Preserve the nominated integration owner; do not assume workers' branch/worktree baseline. Confirm returned work is based on the intended shared state, reconcile conflicts and recheck affected acceptance criteria before integration.
+4. Integrate each completed item under the authorized arrangement. Advance dependent work only after inspecting prerequisite consumability under the linked handoff contract, not from a task/worker completion label alone. A missing prerequisite blocks only affected work; continue independent reachable authorized work. Update the frontier and repeat until all items are integrated or an explicit blocker remains. Do not create/switch branches or worktrees unless authorized.
+5. Review the entire integrated spec boundary against every acceptance criterion; correct gaps and review resulting changes. For criterion-level proof assessment, read [verification](verification.md); reading that reference does not select documentation-first delivery or its pre-code baseline. Report observed evidence, unrun checks, residual blockers and completed scope. Clean up temporary work only when authorized. Commits, pushes, PR/tracker changes and publication require specific authority.
 
 ## Objective
 

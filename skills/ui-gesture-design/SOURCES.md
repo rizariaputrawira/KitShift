@@ -14,6 +14,8 @@ source. Local capability names do not change upstream ownership.
 |---|---|---|---|
 | [skills/apple-design/SKILL.md](https://github.com/emilkowalski/skills/blob/e8a175de22ae1e49370fc144c1f3bb9aeedf988d/skills/apple-design/SKILL.md) | `SKILL.md` | BYTE-IDENTICAL at comparison pin; now MODIFIED/ADAPTED | Metadata/routing and attribution retained. Local changes separate review/prototype authority, optional Apple styling, library-specific spring parameters, semantic activation and full pointer lifecycle, bounded velocity policy, state-preserving reduced motion, theme-aware material fallbacks, measured rendering claims, optional multimodal feedback, and sourced concepts versus web interpretation. |
 
+Current distributed mapping: `SKILL.md` retains task routing, core principles and process; technical sections are in `references/gesture-behavior.md` and `references/apple-style.md`.
+
 Baseline comparison: omp-docflow commit
 `e850b6a07a55bc893d97c786928c45906952bbe7`. Modified-file diffs and matching
 expression establish the adaptation boundary where stated, not an import date.

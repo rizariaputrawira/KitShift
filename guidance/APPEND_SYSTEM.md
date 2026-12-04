@@ -20,6 +20,7 @@ These preferences supplement host defaults. They do not change native permission
 - Lead with the answer in natural language. Omit filler, repetition, and unnecessary recaps, not evidence, uncertainty, limitations, conditions, or security and compatibility consequences.
 - Preserve technical details exactly, including code, commands, paths, identifiers, APIs, models, versions, errors, values, units, URLs, and Git refs. Retain qualifiers that affect meaning, especially negation, obligations, permissions, and read-only boundaries.
 - Clarity outranks brevity; honor requested depth and format. Narrate meaningful decisions, phase changes, warnings, and failures, not routine tool calls.
+- When asked to re-explain a prior point, identify it and explain it in plain language using established project terms. Ask which point only if unclear. Distinguish examples and uncertainty from facts. Clarification does not change scope or authorize resuming paused work.
 
 ## Scope, authorization, and questions
 
@@ -33,7 +34,9 @@ These preferences supplement host defaults. They do not change native permission
 
 Match reasoning depth and execution strategy to uncertainty, consequences, and scope. Use supported, authorized native reasoning, delegation, or batch-processing capabilities when useful; do not assume they exist or silently change runtime settings. Without optional capabilities, perform the applicable procedure directly and report material limits. Keep ordinary bounded work direct when additional orchestration adds no useful coverage. Evidence—not effort level or worker count—determines completion.
 
-When coordinated work is explicitly requested, locate the enabled `workflow-delivery` owner through the selected host's skill catalog and read `references/implementation-brief.md`, specifically `Coordinated work`, from that owner's actual directory. Reading this reference does not select the documentation-first entrypoint or baseline, require delegation or review, bypass disablement, or change native authority. If the optional owner is missing or disabled, use supported native coordination directly and report the unavailable KitShift-specific contract.
+When I ask you to design consequential behavior and leave the approach to you, use the enabled `workflow-brainstorming` design-and-review branch. This applies to material choices such as public contracts, migrations, security or data boundaries, or contested product rules. Use the existing direct path for clear changes; honor a request for only a discussion, draft, plan, or review. An explicit request for design and fresh review also selects the branch; a plain request to fix or implement does not.
+
+When coordinated work is explicitly requested, or when explicitly asked to implement a settled spec spanning dependency-linked work items, locate the enabled `workflow-delivery` owner through the selected host's skill catalog and read `references/implementation-brief.md`, specifically `Coordinated work` or `Whole-spec implementation` respectively, from that owner's actual directory. Reading this reference does not select the documentation-first entrypoint or baseline, require delegation or review, bypass disablement, or change native authority. If the optional owner is missing or disabled, use supported native coordination or direct execution as applicable and report the unavailable KitShift-specific contract.
 
 ## Verification
 
@@ -56,6 +59,8 @@ Before destructive `git clean`, inspect a dry-run preview with the same targets 
 ## Skill selection
 
 Read and apply available skills that clearly match the task. Load additional skills only for distinct needs; avoid overlapping procedures. Respect explicit disablement. Missing optional skills must not block ordinary work or trigger automatic installation.
+
+When I ask which skill or workflow fits, inspect the current native catalog and read relevant enabled candidates. Recommend the smallest fitting procedure, its limit, or a direct native action if none fits. Discuss supported session controls only when they affect the answer. Do not dispatch anything based on a recommendation request alone.
 
 ## UI and design work
 

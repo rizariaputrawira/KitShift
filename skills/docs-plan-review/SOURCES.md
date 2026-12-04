@@ -35,3 +35,7 @@ are conditional on the selected applicable workflow. The semantic coverage
 checklist, read-only result contract, upstream pins and full notice are retained.
 This source revision does not establish consuming-agent behavior or runtime
 permission enforcement.
+
+## Fresh design review — local adaptation
+
+The distinct fresh design branch is original local guidance inspired by the scoped context split in [Elephant-Goldfish architecture](https://github.com/google/elephant-goldfish-model/blob/main/docs/designs/architecture.md). The existing plan-review contract and upstream pins and notices remain unchanged. Native delegation is conditional on the actual host schema and permissions: `task` on omp and `invoke_subagent` on agy when available; neither interface nor fresh-context isolation is promised in every session.

@@ -1,12 +1,14 @@
 # KitShift
 
-**One kit. Any harness.**
+**Design together. Review independently.**
 
 **My personal coding-agent kit**: skills, working preferences, harness settings, and MCP connections in one repository. Clone it on another machine, review the configuration, and explicitly install the setup you want to use.
 
 [Oh My Pi (omp)](https://github.com/can1357/oh-my-pi) and [Antigravity CLI (agy)](https://github.com/google-deepmind/antigravity) are the supported harnesses. They supply the coding-agent runtimes; KitShift supplies the configuration, reusable guidance, subagents, and skills. Pi and Claude Code are prospective targets.
 
 Use this kit to keep a consistent setup across projects without copying credentials or tying your live configuration to a checkout. It is not a harness binary, an application template, or an installer for external services.
+
+Start with [design and review](AGENT-WORKFLOW.md#design-and-review) for consequential choices; clear, small changes can take the direct path.
 
 > [!WARNING]
 > The omp configuration deliberately uses `tools.approvalMode: yolo`. Selected destructive-Git command patterns still prompt, but they are not a sandbox or complete command coverage. Review [safety and privacy](#safety-and-privacy) before installing.
@@ -52,7 +54,7 @@ command "$harness"
 
 ## Capabilities
 
-- **Reusable procedures:** 59 skills covering engineering, data preparation and matching, UI, security, Git, documentation, writing, software licensing and compliance review, task tracking, notebook editing, and handoffs, with their supporting files and attribution.
+- **Reusable procedures:** 57 skills covering engineering, data preparation and matching, UI, security, Git, documentation, writing, software licensing and compliance review, task tracking, notebook editing, and handoffs, with their supporting files and attribution.
 - **Personal working preferences:** append-only guidance for evidence, scope, verification, communication, and credential privacy, universally applied across harnesses (`APPEND_SYSTEM.md` for omp, `rules/AGENTS.md` for agy).
 - **Native harness configurations:** omp cycling model-role selections (`config.yml`), and Antigravity reference host settings (`harnesses/agy/settings.json`).
 - **Dedicated subagents:** eight omp and nine agy definitions, including a local data analyst and distinct research, planning, QA and acceptance responsibilities. See the [identity and authority map](AGENT-WORKFLOW.md#responsibility-to-native-identity). Packaged definitions do not prove runtime dispatch, effective tools, model selection or behavior.
@@ -72,7 +74,7 @@ The repository is the source of truth. The installers copy content into the targ
 | Harness settings | [harnesses/omp/config.yml](harnesses/omp/config.yml) / [harnesses/agy/settings.json](harnesses/agy/settings.json) | `config.yml` (model selectors, YOLO mode) | Reference template (never overwrites host settings) |
 | Personal guidance | [guidance/APPEND_SYSTEM.md](guidance/APPEND_SYSTEM.md) | `APPEND_SYSTEM.md` appended to prompt | `rules/AGENTS.md` always-on plugin rule |
 | Original-material license | [LICENSE](LICENSE) and [scope notice](NOTICE) | Managed root `LICENSE` and `NOTICE` (0644); upstream notices retained in skills | Managed root `LICENSE` and `NOTICE` (0644); upstream notices retained in skills |
-| Skills | [skills/](skills/) | `skills/` directory | `skills/` directory (59 canonical skills) |
+| Skills | [skills/](skills/) | `skills/` directory | `skills/` directory (57 canonical skills) |
 | Subagents | [harnesses/omp/agents/](harnesses/omp/agents/) / [harnesses/agy/agents/](harnesses/agy/agents/) | `agents/` (eight definitions) | `agents/` (nine definitions); [identity and authority map](AGENT-WORKFLOW.md#responsibility-to-native-identity) |
 | MCP connections | [mcp/omp.json](mcp/omp.json) / [mcp/agy.json](mcp/agy.json) | `mcp.json` (GitHub; optional Playwright and OpenDesign) | `mcp_config.json` (LSP, Codegraph, Filesystem; optional Playwright and OpenDesign; GitHub at host level) |
 | Installer | [scripts/install.mjs](scripts/install.mjs) | Agent directory preflight and atomic write | Plugin preflight and atomic write |
@@ -221,6 +223,16 @@ The installer does not remove old paths or obsolete manifest entries. Backups le
 
 </details>
 
+### Retired skill names
+
+Fresh installs omit these names:
+
+- `workflow-skill-selection`: ask “Which skill or workflow fits this task?”
+- `writing-explanation`: ask “Re-explain your previous point in plain language.”
+- `code-implementation`: ask “Implement the approved change,” or “Implement this settled spec and its dependency-linked work items.”
+
+Managed updates retain the old files and their manifest records. For an existing install, use the normal update preview and apply. If you want the old names out of discovery, move only those directories from the actual installed `skills/` root to an unused backup outside all discovery roots, leaving the manifest and local edits intact, then reload the host. Normal installer conflict behavior still applies.
+
 ### Troubleshooting
 
 | Symptom | What to check |
@@ -367,13 +379,13 @@ This adoption added 13 skills and merged into 11 existing owners, for 24 adoptio
 
 | Upstream skill(s) | KitShift owner(s) |
 |---|---|
-| `ask-matt` | [workflow-skill-selection](skills/workflow-skill-selection/SKILL.md) |
+| `ask-matt` | [Skill selection](guidance/APPEND_SYSTEM.md#skill-selection) |
 | `code-review` | [code-review](skills/code-review/SKILL.md) |
 | `codebase-design`, `improve-codebase-architecture` | [code-architecture](skills/code-architecture/SKILL.md) |
 | `diagnosing-bugs` | [code-debugging](skills/code-debugging/SKILL.md) |
 | `domain-modeling` | [docs-domain-modeling](skills/docs-domain-modeling/SKILL.md) |
 | `grill-with-docs`, `grill-me`, `grilling` | [workflow-brainstorming](skills/workflow-brainstorming/SKILL.md) |
-| `implement`, `implement-spec` | [code-implementation](skills/code-implementation/SKILL.md) |
+| `implement`, `implement-spec` | [Ordinary implementation](guidance/APPEND_SYSTEM.md#scope-authorization-and-questions); [whole-spec implementation](skills/workflow-delivery/references/implementation-brief.md#whole-spec-implementation) |
 | `pr` | [git-pr-work](skills/git-pr-work/SKILL.md) |
 | `prototype` | [code-prototyping](skills/code-prototyping/SKILL.md) for logic/state questions; [ui-prototyping](skills/ui-prototyping/SKILL.md) for UI alternatives |
 | `research` | [workflow-research](skills/workflow-research/SKILL.md) |
@@ -388,12 +400,12 @@ This adoption added 13 skills and merged into 11 existing owners, for 24 adoptio
 | `handoff` | [workflow-handoff](skills/workflow-handoff/SKILL.md) |
 | `teach` | [workflow-teaching](skills/workflow-teaching/SKILL.md) |
 | `to-questionnaire` | [workflow-questionnaire](skills/workflow-questionnaire/SKILL.md) |
-| `wait-what` | [writing-explanation](skills/writing-explanation/SKILL.md) |
+| `wait-what` | [Communication style](guidance/APPEND_SYSTEM.md#communication-style) |
 | `writing-for-agents` | [agent-guidance](skills/agent-guidance/SKILL.md) |
 
-Newly adopted descriptions use a compact `[Matt Pocock]` source tag followed by the capability's trigger. Merged skills retain combined contributor tags. Each adapted owner records its exact source paths, modifications, and full Matt Pocock MIT notice in `SOURCES.md` and `LICENSE.matt`; previous source records and notices remain.
+Newly adopted descriptions use a compact `[Matt Pocock]` source tag followed by the capability's trigger. Merged skills retain combined contributor tags. Each adapted owner records its exact source paths, modifications, and full Matt Pocock MIT notice in `SOURCES.md` and `LICENSE.matt`; shared-guidance mappings are recorded by `agent-guidance` and `workflow-delivery`. Previous source records and notices remain.
 
-These adopted procedures are passive instructions packaged for both harnesses, not the upstream plugin or its executables. Explicit-only skills retain `disable-model-invocation: true`; merged owners retain their established exposure. Setup is only needed for the tracker/documentation operations that actually depend on it. No automatic commits, pushes, tracker publication, mandatory subagent topology, universal TDD, or implicit documentation-first baseline is adopted. The optional skill selector recommends a path when requested; it is not a global router.
+These adopted procedures are passive instructions packaged for both harnesses, not the upstream plugin or its executables. Explicit-only skills retain `disable-model-invocation: true`; merged owners retain their established exposure. Setup is only needed for the tracker/documentation operations that actually depend on it. No automatic commits, pushes, tracker publication, mandatory subagent topology, universal TDD, or implicit documentation-first baseline is adopted. Ask which skill fits for a recommendation; that request does not dispatch work.
 
 </details>
 
