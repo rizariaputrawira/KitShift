@@ -10,6 +10,10 @@ The `skill/reference/ios.md` and `skill/reference/android.md` platform reference
 **Original license:** MIT
 **Author:** ehmo
 
+## Taste marketing references
+
+The selective marketing guidance incorporates an adaptation of Taste material, separately attributed and licensed from the retained Impeccable material. The [source record](reference/taste/SOURCES.md) identifies the comparison revisions, local adaptation, and provenance limits. The full MIT notices are [LICENSE.leonxlnx](reference/taste/LICENSE.leonxlnx) and [LICENSE.taste](reference/taste/LICENSE.taste); this adaptation is not an upstream refresh or rights clearance.
+
 ## Local adaptation
 
 The entrypoint records the Impeccable 4.5.0 comparison revision. Local changes retain its design guidance while making persistent helper workflows opt-in, ordinary UI work independent of any particular host, and launcher download/cache/execution effects subject to current authority. Command references and role prompts use available tool/delegation contracts, separate reporting from persistence/repair, and preserve the brief over style defaults. Bundled foreign-format role files are passive references, not registered roles on any host or model/application profiles. Provider-specific helper hooks are not assumed to integrate with any host; use them only when supported and authorized.

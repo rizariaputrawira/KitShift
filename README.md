@@ -54,7 +54,7 @@ command "$harness"
 
 ## Capabilities
 
-- **Reusable procedures:** 55 skills covering engineering, data preparation and matching, UI, security, Git, documentation, writing, software licensing and compliance review, task tracking, notebook editing, and handoffs, with their supporting files and attribution.
+- **Reusable procedures:** 54 skills covering engineering, data preparation and matching, UI, security, Git, documentation, writing, software licensing and compliance review, task tracking, notebook editing, and handoffs, with their supporting files and attribution.
 - **Personal working preferences:** append-only guidance for evidence, scope, verification, communication, and credential privacy, universally applied across harnesses (`APPEND_SYSTEM.md` for omp, `rules/AGENTS.md` for agy).
 - **Native harness configurations:** omp cycling model-role selections (`config.yml`), and Antigravity reference host settings (`harnesses/agy/settings.json`).
 - **Dedicated subagents:** eight omp and nine agy definitions, including a local data analyst and distinct research, planning, QA and acceptance responsibilities. See the [identity and authority map](AGENT-WORKFLOW.md#responsibility-to-native-identity). Packaged definitions do not prove runtime dispatch, effective tools, model selection or behavior.
@@ -74,7 +74,7 @@ The repository is the source of truth. The installers copy content into the targ
 | Harness settings | [harnesses/omp/config.yml](harnesses/omp/config.yml) / [harnesses/agy/settings.json](harnesses/agy/settings.json) | `config.yml` (model selectors, YOLO mode) | Reference template (never overwrites host settings) |
 | Personal guidance | [guidance/APPEND_SYSTEM.md](guidance/APPEND_SYSTEM.md) | `APPEND_SYSTEM.md` appended to prompt | `rules/AGENTS.md` always-on plugin rule |
 | Original-material license | [LICENSE](LICENSE) and [scope notice](NOTICE) | Managed root `LICENSE` and `NOTICE` (0644); upstream notices retained in skills | Managed root `LICENSE` and `NOTICE` (0644); upstream notices retained in skills |
-| Skills | [skills/](skills/) | `skills/` directory | `skills/` directory (55 canonical skills) |
+| Skills | [skills/](skills/) | `skills/` directory | `skills/` directory (54 canonical skills) |
 | Subagents | [harnesses/omp/agents/](harnesses/omp/agents/) / [harnesses/agy/agents/](harnesses/agy/agents/) | `agents/` (eight definitions) | `agents/` (nine definitions); [identity and authority map](AGENT-WORKFLOW.md#responsibility-to-native-identity) |
 | MCP connections | [mcp/omp.json](mcp/omp.json) / [mcp/agy.json](mcp/agy.json) | `mcp.json` (GitHub; optional Playwright and OpenDesign) | `mcp_config.json` (LSP, Codegraph, Filesystem; optional Playwright and OpenDesign; GitHub at host level) |
 | Installer | [scripts/install.mjs](scripts/install.mjs) | Agent directory preflight and atomic write | Plugin preflight and atomic write |
@@ -211,7 +211,7 @@ To migrate an older agy installation made without MCP, run the update preview an
 <details>
 <summary>Expand the historical rename mapping and safe migration steps</summary>
 
-The domain-prefix migration renamed `brand-concepts` to `ui-brand-concepts`, `stitch-design-input` to `ui-stitch-design-input`, `swift-development` to `code-swift-development`, and the `taste-skill` package (previous invocation name `design-taste-frontend`) to `ui-taste-frontend`. Use the canonical names through your host's supported invocation interface. Historical verification records and upstream source paths retain their original names.
+The domain-prefix migration renamed `brand-concepts` to `ui-brand-concepts`, `stitch-design-input` to `ui-stitch-design-input`, `swift-development` to `code-swift-development`, and the `taste-skill` package (previous invocation name `design-taste-frontend`) to `ui-taste-frontend`. That Taste destination was historical and has since been retired in favor of `ui-design` for marketing-site and portfolio work. Use current canonical names through your host's supported invocation interface. Historical verification records and upstream source paths retain their original names.
 
 For an affected installation, do not rename the old directories into the new destinations: the manifest still owns their old paths, so changed files at the new paths are rejected as unmanaged conflicts. Instead:
 
@@ -233,6 +233,7 @@ Fresh installs omit these names:
 - `docs-specification` → `workflow-project-planning`: request a specification from settled context.
 - `workflow-ticket-planning` → `workflow-project-planning`: request implementation tickets for approved scope.
 - `workflow-wayfinder` → `workflow-project-planning`: request a decision map.
+- `ui-taste-frontend` → `ui-design`: request marketing-site or portfolio work.
 
 Managed updates retain the old files and their manifest records. For an existing omp or agy target, preview and apply the normal managed update for the actual target. Then move only old directories that are present from its installed `skills/` root to unused backups outside all discovery roots, preserving their local edits and `.kitshift-manifest.json`, and reload the host. Missing paths need no action. Do not rename an old directory into the new managed path or overwrite a backup. Applying an update alone does not retire the old names. Normal installer conflict behavior still applies.
 
@@ -358,8 +359,8 @@ This is a mixed-source collection, not a claim that every skill is original KitS
 | [Open GSD](https://github.com/open-gsd/gsd-core) | `docs-engineering`, `docs-plan-review`, `workflow-delivery`, `workflow-handoff`, `workflow-handoff-read`, and `workflow-retrospective`. Adapted documentation, verification, handoff, and learning procedures—not the GSD runtime. | MIT: [full notice](skills/docs-engineering/LICENSE.gsd), [documentation sources](skills/docs-engineering/SOURCES.md), and [retrospective sources](skills/workflow-retrospective/SOURCES.md). |
 | [Ponytail — DietrichGebert](https://github.com/DietrichGebert/ponytail) | `code-simplicity` and its review/debt references. | MIT: [full notice](skills/code-simplicity/LICENSE.ponytail) and [resolved current provenance, adopted source pin, and adaptations](skills/code-simplicity/SOURCES.md). Reconciled against the official source; historical import limits are retained separately. |
 | [Emil Kowalski skills](https://github.com/emilkowalski/skills) | `code-swift-development`, `ui-expo-motion`, `ui-gesture-design`, `ui-library-selection`, `ui-mobile-web`, `ui-prototyping`, `ui-sonner`, `ui-stress-test`, and `ui-web-motion`. | MIT: [full notice](skills/code-swift-development/LICENSE.emil), [Swift sources](skills/code-swift-development/SOURCES.md), and [dual-source UI-prototyping record](skills/ui-prototyping/SOURCES.md). UI prototyping retains both [Emil](skills/ui-prototyping/LICENSE.emil) and [Matt](skills/ui-prototyping/LICENSE.matt) notices. |
-| [Taste family — Leonxlnx](https://github.com/Leonxlnx/taste-skill) | `ui-brand-concepts`, `ui-image-generation`, `ui-image-to-code`, `ui-stitch-design-input`, and the expanded baseline for `ui-taste-frontend`. | MIT: [Leonxlnx notice](skills/ui-taste-frontend/LICENSE.leonxlnx), [brand notice](skills/ui-brand-concepts/LICENSE.taste), [image-source mappings](skills/ui-image-generation/SOURCES.md), [Stitch evidence](skills/ui-stitch-design-input/SOURCES.md), and [expanded Taste evidence](skills/ui-taste-frontend/SOURCES.md). |
-| [Taste Skill — tasteskill/tasteskill](https://github.com/tasteskill/tasteskill) | Retained shorter-source comparison for `ui-taste-frontend`, not the identified complete expanded baseline. | MIT, copyright jeettrench: [full notice](skills/ui-taste-frontend/LICENSE.taste) and [source distinction](skills/ui-taste-frontend/SOURCES.md). Both Taste notices remain; neither establishes an ownership transfer. |
+| [Taste family — Leonxlnx](https://github.com/Leonxlnx/taste-skill) | `ui-brand-concepts`, `ui-image-generation`, `ui-image-to-code`, `ui-stitch-design-input`, and passive marketing references in `ui-design` adapted from the expanded Taste baseline. | MIT: [Leonxlnx notice](skills/ui-design/reference/taste/LICENSE.leonxlnx), [brand notice](skills/ui-brand-concepts/LICENSE.taste), [image-source mappings](skills/ui-image-generation/SOURCES.md), [Stitch evidence](skills/ui-stitch-design-input/SOURCES.md), and [expanded Taste evidence](skills/ui-design/reference/taste/SOURCES.md). |
+| [Taste Skill — tasteskill/tasteskill](https://github.com/tasteskill/tasteskill) | Retained shorter-source comparison for the passive `ui-design` Taste references, not the identified complete expanded baseline. | MIT, copyright jeettrench: [full notice](skills/ui-design/reference/taste/LICENSE.taste) and [source distinction](skills/ui-design/reference/taste/SOURCES.md). Both Taste notices remain; neither establishes an ownership transfer. |
 | [Impeccable — Paul Bakaus](https://github.com/pbakaus/impeccable) | `ui-design`, its command references, and bundled helper material, subject to the nested notices below. | Apache-2.0: [full license](skills/ui-design/LICENSE), [entrypoint comparison pin](skills/ui-design/SKILL.md), and [attribution/modification notices](skills/ui-design/NOTICE.md). |
 | [Platform Design Skills — ehmo](https://github.com/ehmo/platform-design-skills) | The iOS/Android references retained inside `ui-design`; separately attributed from Impeccable. | MIT: [full notice](skills/ui-design/LICENSE.platform-design-skills) and [nested attribution](skills/ui-design/NOTICE.md#platform-design-skills). This does not grant rights to all platform documentation, fonts, or trademarks. |
 | [modern-screenshot — qq15725/modern-screenshot](https://github.com/qq15725/modern-screenshot) | `ui-design/scripts/modern-screenshot.umd.js`; the local record identifies an exact-byte match to `modern-screenshot@4.7.0`. | MIT, copyright wxm: [full notice](skills/ui-design/LICENSE.modern-screenshot) and [version/hash evidence and limits](skills/ui-design/NOTICE.md#retained-helper-and-data-limits). This is not a dependency-completeness or security verdict. |
@@ -414,7 +415,7 @@ These adopted procedures are passive instructions packaged for both harnesses, n
 
 #### Historical provenance checks
 
-These checks explain earlier source investigations, not additional skills or separate installation steps. All three packages are part of the [skill catalogue](SKILL-USAGE.md).
+These checks explain earlier source investigations of three originally distinct packages, not three current entrypoints or separate installation steps. Taste material now survives as passive references in `ui-design`; see the [skill catalogue](SKILL-USAGE.md) for current skills.
 
 <details>
 <summary>Expand historical Stitch, Taste and UI-design evidence</summary>
@@ -424,7 +425,7 @@ Three packages were initially excluded while their source records were investiga
 | Package | Established evidence and remaining boundary |
 |---|---|
 | [Stitch input](skills/ui-stitch-design-input/SOURCES.md) | Leonxlnx's MIT source is corroborated by the Google Stitch contribution and an attributed redistribution. The package preserves the locally adapted procedure and illustrative sample; the exact historical import event remains unknown. |
-| [Taste frontend](skills/ui-taste-frontend/SOURCES.md) | Aria's original expanded file exactly matches Leonxlnx's pinned expanded Taste source. The earlier shorter-source comparison did not identify that complete baseline. Both full MIT notices are retained; the current local adaptation is preserved rather than importing newer upstream behavior. |
+| [Taste frontend](skills/ui-design/reference/taste/SOURCES.md) | Aria's original expanded file exactly matches Leonxlnx's pinned expanded Taste source. The earlier shorter-source comparison did not identify that complete baseline. Both full MIT notices are retained; the current adaptation is passive `ui-design` reference material rather than an import of newer upstream behavior. |
 | [UI design](skills/ui-design/NOTICE.md) | Impeccable's Apache-2.0 and nested platform notice remain. The bundled screenshot helper exactly matches `modern-screenshot@4.7.0`, and its full MIT notice is now included. Remaining nested-rights, helper-security, and external-engine limitations are explicitly retained. |
 
 These source comparisons do not prove original authorship, comprehensive rights clearance, or consuming-agent behavior. No expansion is attributed to the kit's owner merely because it appeared in their configuration.

@@ -13,7 +13,7 @@ The earlier review compared only the shorter source below and incorrectly left t
 
 The distributed skill preserves the current installed adaptation, not the historical source's rigid defaults or a newer upstream runtime. Local changes are recorded below. No upstream scripts, block library, service, dependency, model routing, or permission policy is adopted by this package.
 
-Current distributed mapping: `SKILL.md` retains scope, brief inference and final verification; technical material is in `references/design-direction.md`, `references/frontend-craft.md`, `references/pattern-vocabulary.md`, `references/redesign.md`, `references/design-system-lookup.md`, and `references/web-material-approximation.md`.
+Current distributed mapping: the `ui-design` entrypoint routes through [marketing-site guidance](../local/marketing-sites.md); its incumbent [redesign reference](../local/marketing-sites/redesign.md) incorporates the adapted redesign rules. The five sibling references are [design-direction.md](design-direction.md), [frontend-craft.md](frontend-craft.md), [pattern-vocabulary.md](pattern-vocabulary.md), [design-system-lookup.md](design-system-lookup.md), and [web-material-approximation.md](web-material-approximation.md). The two full MIT notices remain local: [LICENSE.leonxlnx](LICENSE.leonxlnx) and [LICENSE.taste](LICENSE.taste). This port is an adaptation, not an upstream refresh or rights clearance.
 
 ## Retained shorter-source comparison
 

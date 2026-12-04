@@ -1,6 +1,6 @@
 # KitShift Skill Use Cases
 
-A practical guide to all **55 skills**: when to choose one, what to ask, and what result to expect. This is a full-coverage example, **not a command to run every skill**.
+A practical guide to all **54 skills**: when to choose one, what to ask, and what result to expect. This is a full-coverage example, **not a command to run every skill**.
 
 ## How to use this guide
 
@@ -177,7 +177,7 @@ flowchart TD
     U7 --> U8["Human selects a direction; production scope is separate"]
     U1 -. "Library comparison explicitly requested" .-> U9["ui-library-selection"]
     U9 --> U10["Recommendation; no automatic install"]
-    U1 -. "Public marketing page only" .-> U11["ui-taste-frontend"]
+    U1 -. "Landing page, portfolio, or marketing redesign" .-> U11["ui-design: marketing reference"]
     U1 --> U12["Web interaction or platform issue"]
     U12 -. "Viewport, keyboard, safe-area or scroll" .-> U13["ui-mobile-web"]
     U12 -. "Direct manipulation needs design" .-> U14["ui-gesture-design"]
@@ -198,13 +198,12 @@ The image-to-code edge requires a separate implementation request; producing an 
 | Skill | Mode | Example prompt | Useful result and boundary |
 |---|---|---|---|
 | [ui-brand-concepts](skills/ui-brand-concepts/SKILL.md) | M | “Propose workshop brand-board directions from the supplied identity; no image generation.” | Brief-led visual proposals, not production assets, trademark clearance, or an implied image-tool call. |
-| [ui-design](skills/ui-design/SKILL.md) | M | “Review the staff booking calendar for scanability and task completion; do not edit.” | Findings tied to the actual dashboard. This is the primary general UI owner; review is not redesign authorization. |
+| [ui-design](skills/ui-design/SKILL.md) | M | “Review the staff booking calendar for scanability and task completion; do not edit.” Or: “Refine the public landing page into a distinctive workshop marketing experience; preserve factual copy.” | Dashboard findings tied to the actual interface; review is not redesign authorization. For the landing page, selective marketing guidance or authorized changes preserve factual copy; that guidance is not for dashboards, data tables, or native UI. |
 | [ui-stitch-design-input](skills/ui-stitch-design-input/SKILL.md) | M | “Draft a proposed Stitch design input from observed tokens; return it here and mark unknowns.” | A proposed, noncanonical design input. Local drafting does not require or invoke the external service. |
 | [ui-image-generation](skills/ui-image-generation/SKILL.md) | M | “Generate a reference image for the mobile booking flow using these supplied labels; images only.” | Requested images, if a permitted tool is available; otherwise a precise prerequisite limit. No frontend implementation. |
 | [ui-image-to-code](skills/ui-image-to-code/SKILL.md) | M | “Implement this supplied booking screenshot using our existing components and real booking actions.” | An authorized frontend implementation and checks; a screenshot does not establish hidden behavior or backend functionality. |
 | [ui-prototyping](skills/ui-prototyping/SKILL.md) | U | “Build three isolated booking-calendar variants with a comparison picker; don't promote any to production.” | Meaningfully different, inspectable alternatives. Selecting and shipping a variant remains a separate scope decision. |
 | [ui-library-selection](skills/ui-library-selection/SKILL.md) | U | “Compare our incumbent notifications with Sonner for booking feedback; recommend only.” | Compatibility and trade-off analysis, not installation, integration, or an automatic stack change. |
-| [ui-taste-frontend](skills/ui-taste-frontend/SKILL.md) | M | “Refine the public landing page into a distinctive workshop marketing experience; preserve factual copy.” | Selective marketing-page guidance or authorized changes. Not the staff dashboard, data tables, or native UI. |
 | [ui-mobile-web](skills/ui-mobile-web/SKILL.md) | M | “Diagnose the Reserve button being covered by the phone keyboard; propose a scoped mobile-web fix.” | Platform-specific evidence and a remedy, with untested device behavior disclosed. Not React Native development. |
 | [ui-gesture-design](skills/ui-gesture-design/SKILL.md) | M | “Design swipe-to-reveal booking actions with cancellation, reversal, and keyboard alternatives.” | A gesture contract including accessible alternatives; implementation is not implied by a design request. |
 | [ui-web-motion](skills/ui-web-motion/SKILL.md) | M | “Implement a restrained, interruptible booking-details transition with reduced-motion support.” | Purposeful motion using the actual web stack. Audit or plan requests remain proposals; Expo is a different branch. |
