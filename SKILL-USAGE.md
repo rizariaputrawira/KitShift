@@ -70,7 +70,16 @@ Use brainstorming for unresolved intent, direct specification synthesis for sett
 ```mermaid
 flowchart TD
     P0["What does the booking work need?"]
-    P0 -->|"Consequential intent is unresolved"| P1["workflow-brainstorming"]
+    P0 -->|"Unresolved intent or design and review requested"| P1["workflow-brainstorming: explore with context"]
+    P1 -->|"Consequential design with approach open, or design and fresh review requested"| PD["Draft one reviewable design or reuse a supplied design"]
+    P1 -->|"Discussion only"| PT["Return the requested discussion; stop"]
+    P0 -. "Independent review of a supplied design requested" .-> PR["docs-plan-review: one fresh, read-only reviewer"]
+    PD -. "Fresh review applies and is available" .-> PR
+    PD -->|"Draft or discussion only"| PS["Return the requested draft or discussion; stop"]
+    PD -. "Fresh review unavailable" .-> PU["Report why the draft is unreviewed"]
+    PR --> PF["Return findings and dispositions, or report an incomplete review"]
+    PF --> PB["User decides whether to build via existing approval path"]
+    PU --> PB
     P0 -->|"Settled context; spec requested"| P8["docs-specification"]
     P0 -->|"Large uncertain effort; decision map requested"| P10["workflow-wayfinder"]
     P0 -->|"Approved scope; ticket breakdown requested"| P11["workflow-ticket-planning"]
@@ -83,6 +92,8 @@ flowchart TD
     P0 -. "Convention setup needed and requested" .-> P12["workflow-project-setup"]
     P0 -. "Consequential multi-slice plan to review" .-> P13["docs-plan-review"]
 ```
+
+Fresh review receives the design and scoped sources, not the earlier conversation. Design and review do not authorize implementation; ordinary authorized fixes can proceed directly under [Design and build](#2-design-and-build).
 
 | Skill | Mode | Example prompt | Useful result and boundary |
 |---|---|---|---|
