@@ -54,7 +54,7 @@ command "$harness"
 
 ## Capabilities
 
-- **Reusable procedures:** 57 skills covering engineering, data preparation and matching, UI, security, Git, documentation, writing, software licensing and compliance review, task tracking, notebook editing, and handoffs, with their supporting files and attribution.
+- **Reusable procedures:** 55 skills covering engineering, data preparation and matching, UI, security, Git, documentation, writing, software licensing and compliance review, task tracking, notebook editing, and handoffs, with their supporting files and attribution.
 - **Personal working preferences:** append-only guidance for evidence, scope, verification, communication, and credential privacy, universally applied across harnesses (`APPEND_SYSTEM.md` for omp, `rules/AGENTS.md` for agy).
 - **Native harness configurations:** omp cycling model-role selections (`config.yml`), and Antigravity reference host settings (`harnesses/agy/settings.json`).
 - **Dedicated subagents:** eight omp and nine agy definitions, including a local data analyst and distinct research, planning, QA and acceptance responsibilities. See the [identity and authority map](AGENT-WORKFLOW.md#responsibility-to-native-identity). Packaged definitions do not prove runtime dispatch, effective tools, model selection or behavior.
@@ -74,7 +74,7 @@ The repository is the source of truth. The installers copy content into the targ
 | Harness settings | [harnesses/omp/config.yml](harnesses/omp/config.yml) / [harnesses/agy/settings.json](harnesses/agy/settings.json) | `config.yml` (model selectors, YOLO mode) | Reference template (never overwrites host settings) |
 | Personal guidance | [guidance/APPEND_SYSTEM.md](guidance/APPEND_SYSTEM.md) | `APPEND_SYSTEM.md` appended to prompt | `rules/AGENTS.md` always-on plugin rule |
 | Original-material license | [LICENSE](LICENSE) and [scope notice](NOTICE) | Managed root `LICENSE` and `NOTICE` (0644); upstream notices retained in skills | Managed root `LICENSE` and `NOTICE` (0644); upstream notices retained in skills |
-| Skills | [skills/](skills/) | `skills/` directory | `skills/` directory (57 canonical skills) |
+| Skills | [skills/](skills/) | `skills/` directory | `skills/` directory (55 canonical skills) |
 | Subagents | [harnesses/omp/agents/](harnesses/omp/agents/) / [harnesses/agy/agents/](harnesses/agy/agents/) | `agents/` (eight definitions) | `agents/` (nine definitions); [identity and authority map](AGENT-WORKFLOW.md#responsibility-to-native-identity) |
 | MCP connections | [mcp/omp.json](mcp/omp.json) / [mcp/agy.json](mcp/agy.json) | `mcp.json` (GitHub; optional Playwright and OpenDesign) | `mcp_config.json` (LSP, Codegraph, Filesystem; optional Playwright and OpenDesign; GitHub at host level) |
 | Installer | [scripts/install.mjs](scripts/install.mjs) | Agent directory preflight and atomic write | Plugin preflight and atomic write |
@@ -230,8 +230,11 @@ Fresh installs omit these names:
 - `workflow-skill-selection`: ask “Which skill or workflow fits this task?”
 - `writing-explanation`: ask “Re-explain your previous point in plain language.”
 - `code-implementation`: ask “Implement the approved change,” or “Implement this settled spec and its dependency-linked work items.”
+- `docs-specification` → `workflow-project-planning`: request a specification from settled context.
+- `workflow-ticket-planning` → `workflow-project-planning`: request implementation tickets for approved scope.
+- `workflow-wayfinder` → `workflow-project-planning`: request a decision map.
 
-Managed updates retain the old files and their manifest records. For an existing install, use the normal update preview and apply. If you want the old names out of discovery, move only those directories from the actual installed `skills/` root to an unused backup outside all discovery roots, leaving the manifest and local edits intact, then reload the host. Normal installer conflict behavior still applies.
+Managed updates retain the old files and their manifest records. For an existing omp or agy target, preview and apply the normal managed update for the actual target. Then move only old directories that are present from its installed `skills/` root to unused backups outside all discovery roots, preserving their local edits and `.kitshift-manifest.json`, and reload the host. Missing paths need no action. Do not rename an old directory into the new managed path or overwrite a backup. Applying an update alone does not retire the old names. Normal installer conflict behavior still applies.
 
 ### Troubleshooting
 
@@ -392,10 +395,10 @@ This adoption added 13 skills and merged into 11 existing owners, for 24 adoptio
 | `retro` | [workflow-retrospective](skills/workflow-retrospective/SKILL.md) |
 | `setup-matt-pocock-skills` | [workflow-project-setup](skills/workflow-project-setup/SKILL.md) |
 | `tdd` | [code-tdd](skills/code-tdd/SKILL.md) |
-| `to-spec` | [docs-specification](skills/docs-specification/SKILL.md) |
-| `to-tickets` | [workflow-ticket-planning](skills/workflow-ticket-planning/SKILL.md) |
+| `to-spec` | [workflow-project-planning: specification](skills/workflow-project-planning/references/specification.md) |
+| `to-tickets` | [workflow-project-planning: implementation tickets](skills/workflow-project-planning/references/implementation-tickets.md) |
 | `triage` | [git-triage](skills/git-triage/SKILL.md) |
-| `wayfinder` | [workflow-wayfinder](skills/workflow-wayfinder/SKILL.md) |
+| `wayfinder` | [workflow-project-planning: decision map](skills/workflow-project-planning/references/decision-map.md) |
 | `wizard` | [workflow-wizard](skills/workflow-wizard/SKILL.md) |
 | `handoff` | [workflow-handoff](skills/workflow-handoff/SKILL.md) |
 | `teach` | [workflow-teaching](skills/workflow-teaching/SKILL.md) |

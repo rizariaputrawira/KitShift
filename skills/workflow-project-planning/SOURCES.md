@@ -1,0 +1,20 @@
+# Sources and adaptation — project planning
+
+## Exact pinned sources
+
+Source repository: [mattpocock/skills](https://github.com/mattpocock/skills), revision `5beb35b040e3de97e54fa9e386d7e42d15c295c2`, MIT, full notice in `LICENSE.matt`.
+
+|Exact upstream path|Local file|Adopted mechanism|Divergence|Notice|
+|---|---|---|---|---|
+|[`skills/engineering/to-spec/SKILL.md`](https://raw.githubusercontent.com/mattpocock/skills/5beb35b040e3de97e54fa9e386d7e42d15c295c2/skills/engineering/to-spec/SKILL.md)|`references/specification.md`|Conversation/code synthesis without re-interview, domain vocabulary/ADR awareness, consumer test-seam selection, problem/solution/implementation/testing/boundary specification.|No mandatory tracker/labels, excessive story boilerplate or extra seam-approval ritual. Canonical requirements/design owners, source-grounded acceptance, native permissions and user-authorized persistence/publication govern.|`LICENSE.matt`|
+|[`skills/engineering/to-tickets/SKILL.md`](https://raw.githubusercontent.com/mattpocock/skills/5beb35b040e3de97e54fa9e386d7e42d15c295c2/skills/engineering/to-tickets/SKILL.md)|`references/implementation-tickets.md`|Tracer-bullet end-to-end tickets, genuine blocker graph/frontier, wide mechanical migration expand/migrate/contract exception.|No mandatory tracker publication, ready-for-agent labels, parent mutation, fixed sizing/context claims or automatic workflow; publication requires explicit authorization and actual tracker contract. Uses native permission and canonical domain owners.|`LICENSE.matt`|
+|[`skills/engineering/wayfinder/SKILL.md`](https://raw.githubusercontent.com/mattpocock/skills/5beb35b040e3de97e54fa9e386d7e42d15c295c2/skills/engineering/wayfinder/SKILL.md)|`references/decision-map.md`|Named destination, index vs decision detail, fog vs sharp ticket vs out-of-scope, ticket types, map/chart and one-decision advance, frontier recalculation.|No foreign Skill calls, mandatory subagents/branches/pushes, forced tracker map, auto-assignment/claim, label schema or concurrency assumption. Tracker persistence and changes require explicit authority; native approval and canonical owners prevail.|`LICENSE.matt`|
+|[`LICENSE`](https://raw.githubusercontent.com/mattpocock/skills/5beb35b040e3de97e54fa9e386d7e42d15c295c2/LICENSE)|`LICENSE.matt`|Full upstream MIT notice, unmodified.|None.|`LICENSE.matt`|
+
+The entrypoint is user-invoked (`disable-model-invocation: true`). Source description/publishing defaults are constrained to authorized host operations. No upstream scripts or agent metadata are imported.
+
+The specification source has no upstream companions. Substantive acceptance/content shape is maintained in `references/content-contract.md`, shared passively with brainstorming and delivery without invoking this explicit-only procedure. Domain terms/ADRs route to `docs-domain-modeling`; specification synthesis and optional publication remain here.
+
+Ticket planning defaults to a clean caller-migrating cutover. Expand/migrate/contract requires an actual approved compatibility requirement and an explicit removal condition; migration width alone does not justify compatibility scaffolding. The local dependency-handoff refinement links genuine output/input edges to the delivery implementation brief for promised output locators, consumer expectations and handoff ownership. Planning neither transports prerequisites nor establishes readiness or dispatch authority.
+
+Wayfinder has no upstream procedural companions; its GitHub/GitLab/local operations were adapted from configured tracker companion sources under the still-separate `workflow-project-setup`, not imported as executable recipes. Research, prototype, domain-modeling, implementation and architecture pointers refer to native local skills. Local integration replaces the upstream one-decision-per-session cap with one decision at a time across authorized scope: an explicit whole-map request continues through the ready frontier instead of silently reducing the deliverable to one ticket.

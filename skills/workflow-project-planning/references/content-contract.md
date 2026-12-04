@@ -1,6 +1,6 @@
 # Source-grounded specification content contract
 
-Load when synthesizing substantive acceptance criteria or implementation/test contracts; the entrypoint owns synthesis and permission to persist/publish.
+Load when synthesizing substantive acceptance criteria or implementation/test contracts; the [specification procedure](specification.md) owns synthesis and the conditions for persistence and publication; reading this contract does not invoke that procedure.
 
 ## Required content, proportionately
 

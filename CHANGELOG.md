@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Consolidated explicit specification, decision-map and implementation-ticket requests under `workflow-project-planning`; retained their separate authority boundaries and documented safe retirement of installed old names.
+
 - Clarified that “use best practice” delegates routine choices so ordinary work can continue without repeated confirmations. Material decisions, native approvals, and explicit pauses still apply.
 
 - Aligned the omp configuration template with the existing local profile: updated slow and plan model roles, reset-redemption settings, setup version and automatic-update setting. The local configuration was left untouched.

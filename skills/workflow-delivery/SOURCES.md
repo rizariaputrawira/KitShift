@@ -156,7 +156,7 @@ unchanged. These are source-reviewed corrections, not runtime or actor evidence.
 
 ## Active Matt Pocock adoption integration — 2026-10-22
 
-The reusable specification content contract now lives in `docs-specification/references/content-contract.md`; this delivery owner's `references/specification.md` links to it rather than maintaining duplicate content/readiness rules. The new owner records the current Matt Pocock source pin and retains the full notice. Existing historical source pins and verification records above remain unchanged. The opted-in delivery baseline and native authorization remain owned here; sharing a passive reference neither invokes an explicit-only workflow nor authorizes tracker publication.
+The reusable specification content contract first moved to `docs-specification/references/content-contract.md`; it now lives in `workflow-project-planning/references/content-contract.md`, which this delivery owner's `references/specification.md` links to rather than maintaining duplicate content/readiness rules. The current owner records the Matt Pocock source pin and retains the full notice. Existing historical source pins and verification records above remain unchanged. The opted-in delivery baseline and native authorization remain owned here; sharing a passive reference neither invokes an explicit-only workflow nor authorizes tracker publication.
 
 ## Local workflow-contract refinement
 

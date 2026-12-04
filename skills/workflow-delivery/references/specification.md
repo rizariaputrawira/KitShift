@@ -11,6 +11,6 @@ Load when a delivery outcome must be synthesized or clarified. The consuming rol
 
 ## Shared content and readiness contract
 
-For the required acceptance/content shape, independently derived evidence, canonical ownership, and planning-readiness criteria, read the shared [specification content contract](../../docs-specification/references/content-contract.md). This is a passive reference load, not invocation of the explicit-only specification workflow or permission to publish to a tracker. Keep delivery-specific baseline and approval integration here; do not maintain a second specification template.
+For the required acceptance/content shape, independently derived evidence, canonical ownership, and planning-readiness criteria, read the shared [specification content contract](../../workflow-project-planning/references/content-contract.md). This is a passive reference load, not invocation of the explicit-only specification workflow or permission to publish to a tracker. Keep delivery-specific baseline and approval integration here; do not maintain a second specification template.
 
 Planning sufficiency is not permission to implement. Only for explicitly selected or project-required documentation-first delivery, require the selected [documentation baseline](documentation-baseline.md#before-code-readiness), including design and planned verification intent, reviewed with the implementation plan. Persist necessary reviewed content within current authority before app code for that workflow. A new app or substantial feature alone does not impose this gate.

@@ -1,6 +1,6 @@
 # KitShift Skill Use Cases
 
-A practical guide to all **57 skills**: when to choose one, what to ask, and what result to expect. This is a full-coverage example, **not a command to run every skill**.
+A practical guide to all **55 skills**: when to choose one, what to ask, and what result to expect. This is a full-coverage example, **not a command to run every skill**.
 
 ## How to use this guide
 
@@ -65,7 +65,7 @@ For a small, clear bug, skip the large-project planning and design branches. For
 
 Plain queries can also ask “Which available skill fits an uncertain booking policy?” or “Re-explain your previous point about a hold versus a confirmed reservation.” A recommendation does not dispatch work; clarification does not change the task.
 
-Use brainstorming for unresolved intent, direct specification synthesis for settled context, wayfinding only when consequential decisions still obstruct the route, and ticket breakdown only when requested for settled scope. Setup applies only when needed and requested; none is a universal predecessor.
+Use brainstorming for unresolved intent. Explicitly request project planning's specification branch for settled context, decision map for unresolved decisions obstructing the route, or implementation tickets for approved scope. Setup applies only when needed and requested; none is a universal predecessor.
 
 ```mermaid
 flowchart TD
@@ -80,9 +80,9 @@ flowchart TD
     PR --> PF["Return findings and dispositions, or report an incomplete review"]
     PF --> PB["User decides whether to build via existing approval path"]
     PU --> PB
-    P0 -->|"Settled context; spec requested"| P8["docs-specification"]
-    P0 -->|"Large uncertain effort; decision map requested"| P10["workflow-wayfinder"]
-    P0 -->|"Approved scope; ticket breakdown requested"| P11["workflow-ticket-planning"]
+    P0 -->|"Settled context; spec requested"| P8["workflow-project-planning: specification"]
+    P0 -->|"Large uncertain effort; decision map requested"| P10["workflow-project-planning: decision map"]
+    P0 -->|"Approved scope; ticket breakdown requested"| P11["workflow-project-planning: implementation tickets"]
     P0 -. "Ask to learn a concept" .-> P3["workflow-teaching"]
     P0 -. "Terms or relationships conflict" .-> P5["docs-domain-modeling"]
     P0 -. "An external fact is missing" .-> P6["workflow-research"]
@@ -104,12 +104,14 @@ Fresh review receives the design and scoped sources, not the earlier conversatio
 | [docs-domain-modeling](skills/docs-domain-modeling/SKILL.md) | M | “Resolve the meanings of hold, reservation, loan, and return; propose glossary wording.” | Definitions, relationships, and justified ADR proposals; no unauthorized document or code changes. |
 | [workflow-project-setup](skills/workflow-project-setup/SKILL.md) | U | “Record our existing tracker, triage labels, and document locations; don't create remote labels.” | A project-specific workflow contract, preserving incumbent owners; not installation or tracker publication. |
 | [docs-engineering](skills/docs-engineering/SKILL.md) | M | “Find the authoritative booking requirements and missing documentation; status only.” | Evidence-backed document context and next steps. Status does not adopt or migrate a documentation tree. |
-| [docs-specification](skills/docs-specification/SKILL.md) | U | “Synthesize our settled booking discussion into a spec; draft it here without publishing.” | Observable acceptance, errors, exclusions, and evidence needs—not another interview or implementation approval. |
-| [workflow-wayfinder](skills/workflow-wayfinder/SKILL.md) | U | “Map unresolved decisions for multi-workshop booking; propose the map without tracker writes.” | A destination, sharp questions, unresolved fog, and a decision frontier; not premature implementation tickets. |
-| [workflow-ticket-planning](skills/workflow-ticket-planning/SKILL.md) | U | “Split the settled booking spec into complete end-to-end tickets with genuine blockers; draft only.” | An acyclic dependency graph with criterion coverage; no automatic ticket publication. |
+| [workflow-project-planning](skills/workflow-project-planning/SKILL.md) | U | See the three independent requests below. | Decision map, source-grounded specification, or verifiable implementation tickets; drafting does not authorize publication or implementation. |
 | [docs-plan-review](skills/docs-plan-review/SKILL.md) | M | “Review this design independently” or “Review this multi-slice plan for acceptance coverage, integration seams, and missing prerequisites.” | Read-only design or plan findings and gaps. Review does not implement or approve. |
 
-**Choose the distinction:** an interview resolves intent; research resolves external facts; a questionnaire collects another person's knowledge; a specification synthesizes settled context; ticket planning slices executable work; wayfinding maps unresolved decisions.
+- “Use workflow-project-planning to synthesize our settled booking discussion into a spec; draft it here without publishing.” → Observable acceptance, errors, exclusions, and evidence needs—not another interview or implementation approval.
+- “Use workflow-project-planning to map unresolved decisions for multi-workshop booking; propose the map without tracker writes.” → A destination, sharp questions, unresolved fog, and a decision frontier; not premature implementation tickets.
+- “Use workflow-project-planning to split the approved booking spec into complete end-to-end tickets with genuine blockers; draft only.” → An acyclic dependency graph with criterion coverage; no automatic ticket publication.
+
+**Choose the distinction:** an interview resolves intent; research resolves external facts; a questionnaire collects another person's knowledge. Project planning's specification synthesizes settled context, its tickets slice approved executable work, and its decision map charts unresolved decisions; these branches are not sequential prerequisites.
 
 For [parallel authoring](skills/docs-engineering/SKILL.md#author-scope), ask: “Use `docs-engineering author` to draft the applicable booking documents in parallel, reconcile shared decisions, and save the set. I delegate in-scope decisions; ask only for decisions or signoffs I must make. Assess the selected ISO requirements against available evidence.”
 
